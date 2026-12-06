@@ -33,6 +33,9 @@ export const validSession = (v: unknown, completed: boolean): boolean => {
         return false;
     if (v.scope !== undefined && (!obj(v.scope) || v.scope.kind !== 'course' || !str(v.scope.courseId) || !['flashcards','quiz','grammar'].includes(v.mode as string) || v.lesson !== undefined || v.stageReview !== undefined || v.training !== undefined))
         return false;
+    // D-82: runda „Fiszek na kartkówkę” to zwykła sesja fiszek modułu; `total` obejmuje cały zestaw, więc nie jest mniejsze niż ta runda.
+    if (v.cram !== undefined && (!obj(v.cram) || !integer(v.cram.round) || v.cram.round < 1 || !integer(v.cram.total) || v.cram.total > 1000 || !Array.isArray(v.items) || v.cram.total < v.items.length || v.mode !== 'flashcards' || v.scope !== undefined || v.lesson !== undefined || v.stageReview !== undefined || v.training !== undefined))
+        return false;
     if (v.lesson !== undefined && (!obj(v.lesson) || !str(v.lesson.id) || !str(v.lesson.title) || v.mode !== 'lesson' || v.lesson.edition !== undefined && v.lesson.edition !== 2))
         return false;
     if (v.mode === 'lesson' && !v.lesson)

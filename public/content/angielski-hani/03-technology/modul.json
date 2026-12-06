@@ -55,5 +55,144 @@
   "readingsFile": "czytanki.json",
   "journeyPaths": [
     "angielski-hani/03-technology/sciezka.json"
+  ],
+  "wordTopics": [
+    {
+      "id": "lekcja-3-1",
+      "lesson": "3.1",
+      "title": "Technologia, używanie technologii",
+      "wordIds": [
+        "camera",
+        "computer",
+        "headphones",
+        "keyboard",
+        "laptop",
+        "mobile-phone",
+        "mouse",
+        "printer",
+        "screen",
+        "speakers",
+        "tablet",
+        "tv",
+        "chat-online",
+        "download-a-song",
+        "send-an-email",
+        "surf-the-internet",
+        "take-a-photo",
+        "take-a-selfie",
+        "talk-on-the-phone",
+        "text-a-friend",
+        "between",
+        "go-to-bed",
+        "how-many-times",
+        "how-often",
+        "more",
+        "spend-time"
+      ]
+    },
+    {
+      "id": "lekcja-3-2",
+      "lesson": "3.2",
+      "title": "Out of class",
+      "wordIds": [
+        "go-on",
+        "thats-a-surprise",
+        "wait-a-minute",
+        "ask-for",
+        "at-the-moment",
+        "chat",
+        "downstairs",
+        "laugh",
+        "lets-see",
+        "over-there",
+        "paper",
+        "poor",
+        "sit",
+        "sit-down",
+        "take-an-order",
+        "wrong",
+        "interested-in"
+      ]
+    },
+    {
+      "id": "lekcja-3-3",
+      "lesson": "3.3",
+      "title": "Uczucia",
+      "wordIds": [
+        "angry",
+        "bored",
+        "happy",
+        "sad",
+        "scared",
+        "tired",
+        "worried",
+        "come-on",
+        "dance",
+        "down-north-street",
+        "drive",
+        "finger",
+        "look-tired",
+        "look-for",
+        "rubbish-lorry",
+        "there-he-is",
+        "whats-that-noise",
+        "whats-the-matter"
+      ]
+    },
+    {
+      "id": "lekcja-3-4",
+      "lesson": "3.4",
+      "title": "Rozmawianie przez telefon",
+      "wordIds": [
+        "bye",
+        "can-i-speak",
+        "hello-its-elena",
+        "im-afraid-hes-out",
+        "its-elena-for-you",
+        "just-a-moment",
+        "hang-on",
+        "see-you-soon",
+        "magazine",
+        "mobile-phone"
+      ]
+    },
+    {
+      "id": "lekcja-3-5",
+      "lesson": "3.5",
+      "title": "Konstrukcje przymiotnikowe",
+      "wordIds": [
+        "excited-about",
+        "worried-about",
+        "bad-at",
+        "good-at",
+        "interested-in",
+        "scared-of",
+        "a-bit",
+        "activities",
+        "adventure",
+        "alien",
+        "be-sick",
+        "do-you-like-it-here",
+        "enjoy",
+        "fly",
+        "not-really",
+        "other",
+        "real",
+        "rocket",
+        "simulator",
+        "space-travel",
+        "space-walking",
+        "spider"
+      ]
+    },
+    {
+      "id": "lekcja-3-6",
+      "lesson": "3.6",
+      "title": "also, own",
+      "wordIds": [
+        "also",
+        "own"
+      ]
+    }
   ]
 }

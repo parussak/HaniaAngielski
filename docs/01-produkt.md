@@ -47,7 +47,7 @@ Pod powitaniem użytkownik widzi kurs i przycisk „Wybierz kurs”. Mapy i modu
 | Sposób | Doświadczenie użytkownika |
 | --- | --- |
 | Nauka prowadzona | Użytkownik wybiera kurs i moduł, a 1–3 mapy prowadzą przez jego najważniejsze słownictwo i gramatykę. Każda mapa ma kilka lekcji, w tym odpowiednio umieszczone treningi i powtórki. |
-| Nauka swobodna | Użytkownik wybiera fiszki, quiz lub gramatykę z materiału konkretnego modułu albo z dotychczas poznanego materiału całego wybranego kursu. |
+| Nauka swobodna | Użytkownik wybiera fiszki, quiz lub gramatykę z materiału konkretnego modułu albo z dotychczas poznanego materiału całego wybranego kursu. W module z tematami „Naucz się na kartkówkę” powtarza wszystkie hasła wybranych tematów w rundach ([D-82](decyzje.md)). |
 
 „Globalny” zakres dotyczy wybranego kursu. Nie oznacza przypadkowego mieszania francuskiego, angielskiego i włoskiego. Reguły zakresu są opisane w [nauce](03-nauka.md), a powiązania obiektów w [mechanice](02-mechanika.md).
 

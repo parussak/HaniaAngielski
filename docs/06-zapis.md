@@ -66,6 +66,7 @@ Gdzie aplikacja przechowuje wyniki, jakie pola mają znaczenie i jak chronimy do
 | `ritual: opening \| finale` | Dobrowolne otwarcie lub finał modułu (D-49); przy `training.kind: extra` |
 | `recall.stageId` | Kocia powtórka; klucz lekcji kończy się `-recall-1` / `-recall-2` |
 | `scope: { kind: "course", courseId }` | Sesja globalna z poznanego zakresu kursu |
+| `cram: { round, total }` | Runda „Fiszek na kartkówkę” (D-82): numer rundy i wielkość całego zestawu (nie tej rundy); tylko sesja `flashcards` bez `scope`, `lesson`, `training`, `stageReview`; brak pola = zwykła sesja |
 | `lesson.edition: 2` | Sesja z poprawionej wersji lekcji Food |
 | `pairSelection`, `draftAnswer`, `gapPlacements`, `gapSelection`, `boardSummary` | Robocze stany plansz, banku i podsumowań; błędne słowo zostaje w `gapPlacements` |
 

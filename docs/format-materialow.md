@@ -102,6 +102,20 @@ Każdy wpis ma własne `id`, źródło, ilustrację i warianty językowe. Warian
 
 Nie łączymy znaczeń według samej pisowni. To samo słowo oznaczające napój i kolor potrzebuje dwóch identyfikatorów, z osobnymi ilustracjami. Z kolei jedno znaczenie występujące w kilku językach może współdzielić ilustrację, ale jego wykonania w różnych kursach nadal mają osobne wyniki.
 
+## Tematy kartkówki (D-82)
+
+Opcjonalne pole `wordTopics` w `modul.json` włącza ekran „Naucz się na kartkówkę” dla modułu. To lista tematów, np. lekcji z Wordlist; każdy ma jawną listę haseł, a nie przypisanie przez pole `group`, bo to samo hasło może stać w dwóch lekcjach podręcznika (np. `interested in` w 3.2 i 3.5).
+
+```json
+"wordTopics": [
+  { "id": "lekcja-3-5", "lesson": "3.5", "title": "Konstrukcje przymiotnikowe", "wordIds": ["good-at", "interested-in", "rocket"] }
+]
+```
+
+- `id`: małe litery, cyfry i myślniki, niepowtarzalny w module. `title`: nazwa pokazywana Hani. `lesson`: opcjonalny numer lekcji, pokazywany przed nazwą.
+- `wordIds`: identyfikatory z `slownictwo.json`, bez powtórzeń w temacie. Nieistniejący identyfikator odrzuca `check:content`.
+- Nie zmienia `id` ani `rev` haseł; dodanie lub zmiana tematu nie wpływa na postępy. Moduł bez tego pola nie pokazuje przycisku.
+
 ## Zgodność ze starym Food
 
 Dotychczasowa tablica słów `front` / `back` / `answers` nadal działa. Food pozostaje w tym formacie i nie został przepisany. Podczas wczytywania otrzymuje model znaczeń na podstawie języków kursu, a silnik nadal dostaje zgodną projekcję `Word` i `Exercise`. Nowe znaczenia również są projektowane do tych samych typów ćwiczeń.

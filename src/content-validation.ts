@@ -71,6 +71,8 @@ export function validateModules(input: unknown): Module[] {
     if(m.level!==undefined && !['A1','A2','B1','B2','C1','C2'].includes(m.level as string))return fail('niepoprawny poziom modułu.');
     if (!Array.isArray(m.words) || !m.words.length || !m.words.every(w=>obj(w) && text(w.id) && text(w.front) && text(w.back) && text(w.source) && (w.answers===undefined || texts(w.answers)))) return fail(`sprawdź slownictwo.json (${m.id}).`);
     if(m.basicFlashcardIds!==undefined && (!texts(m.basicFlashcardIds)||new Set(m.basicFlashcardIds).size!==m.basicFlashcardIds.length||!m.basicFlashcardIds.every(id=>(m.words as Word[]).some(w=>w.id===id))))return fail(`sprawdź listę podstawowych fiszek (${m.id}).`);
+    // D-82: tematy kartkówki — jawne listy haseł; to samo hasło może należeć do kilku tematów.
+    if(m.wordTopics!==undefined && (!Array.isArray(m.wordTopics)||new Set(m.wordTopics.map(t=>obj(t)&&t.id)).size!==m.wordTopics.length||!m.wordTopics.every(t=>obj(t)&&typeof t.id==='string'&&/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(t.id)&&text(t.title)&&(t.lesson===undefined||text(t.lesson))&&texts(t.wordIds)&&new Set(t.wordIds).size===t.wordIds.length&&t.wordIds.every(id=>(m.words as Word[]).some(w=>w.id===id)))))return fail(`sprawdź tematy fiszek (${m.id}).`);
     if (!Array.isArray(m.grammar) || !m.grammar.every(r=>obj(r) && text(r.id) && text(r.title) && text(r.explanation) && texts(r.examples) && text(r.source) && (r.grammarTopicId===undefined||typeof r.grammarTopicId==='string'&&/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(r.grammarTopicId)))) return fail(`sprawdź gramatyka.json (${m.id}).`);
     if (!Array.isArray(m.exercises) || !m.exercises.length) return fail(`brak zadań (${m.id}).`);
     for (const q of m.exercises) {

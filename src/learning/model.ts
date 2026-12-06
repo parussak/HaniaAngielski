@@ -2,6 +2,20 @@ import type {Adventure} from './adventure-state.ts';
 import type { HistoryPage, HistorySummary } from '../history.ts';
 import type { Illustration, Meaning } from '../materials/model.ts';
 export type { Illustration, Meaning, LanguageVariant, Course, GrammarTopic, MaterialLibrary } from '../materials/model.ts';
+/** Temat kartkówki: nazwa, opcjonalny numer lekcji i jawna lista haseł (`Word.id`). */
+export interface WordTopic {
+    id: string;
+    title: string;
+    lesson?: string;
+    wordIds: string[];
+}
+/** Temat kartkówki: nazwa, opcjonalny numer lekcji i jawna lista haseł (`Word.id`). */
+export interface WordTopic {
+    id: string;
+    title: string;
+    lesson?: string;
+    wordIds: string[];
+}
 export interface Word {
     article?: ArticleGuidance;
     illustration?: Illustration;
@@ -106,6 +120,8 @@ export interface Module {
     scenes?: Scene[];
     readings?: Reading[];
     basicFlashcardIds?: string[];
+    /** D-82: tematy do „Fiszek na kartkówkę”; hasło może należeć do kilku tematów. */
+    wordTopics?: WordTopic[];
 }
 export type Mode = 'flashcards' | 'flashcards-basic' | 'quiz' | 'grammar' | 'dialogue' | 'reading' | 'review' | 'lesson' | 'training';
 export const isFlashcardMode = (mode: Mode) => mode === 'flashcards' || mode === 'flashcards-basic';
@@ -147,6 +163,8 @@ export interface Session {
     fixedLength?: true;
     lessonRewarded?: true;
     scope?: { kind: 'course'; courseId: string };
+    /** D-82: runda „Fiszek na kartkówkę”; `total` to wielkość całego zestawu, nie tej rundy. */
+    cram?: { round: number; total: number };
     training?: { kind: 'map' | 'extra'; rewarded?: boolean };
     stageReview?: {
         id: string;

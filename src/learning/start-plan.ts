@@ -42,6 +42,8 @@ export interface StartInput {
     lastSession: Session | null;
     /** Identyfikatory tematów gramatyki wybranego kursu. */
     grammarTopicIds: ReadonlySet<string>;
+    /** D-82: tematy zaznaczone na ekranie „Naucz się na kartkówkę”. */
+    cramTopicIds?: readonly string[];
 }
 
 export const newSessionConfirm = 'Nowa sesja zastąpi niedokończoną sesję. Zakończone wyniki pozostaną zachowane. Kontynuować?';

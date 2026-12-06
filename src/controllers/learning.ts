@@ -24,6 +24,8 @@ export interface LearningState extends AnswerState, ReadingState, SessionStartSt
     readonly progress: Progress;
     // Oba kontrolery liczą zdania czytanki na ekranie; pole jedno, zmienia je kontroler czytanki.
     readingShown?: ReadingState['readingShown'];
+    // D-82: wybór tematów kartkówki zmienia tylko nawigacja (`cram-open`, `cram-toggle`).
+    cramTopicIds: string[];
 }
 interface LearningPorts {
     /** Ponowne wczytanie strony (w przeglądarce `location.reload`) — ponowienie ładowania map. */
@@ -84,6 +86,15 @@ export function createLearningController(state: LearningState, { mutate, schedul
         case 'module':{
             const m = state.modules.find(m => m.id === payload.id);
             if (m) { if (courseKey(m) !== state.selectedCourseId) await courses.select(courseKey(m)); state.selected = m; state.screen = 'setup'; }
+            return true;
+        }
+        case 'cram-open':{
+            if (state.selected?.wordTopics?.length) { state.cramTopicIds = []; state.screen = 'cram'; }
+            return true;
+        }
+        case 'cram-toggle':{
+            if (state.screen !== 'cram' || !state.selected.wordTopics?.some(t => t.id === payload.id)) return true;
+            state.cramTopicIds = state.cramTopicIds.includes(payload.id) ? state.cramTopicIds.filter(id => id !== payload.id) : [...state.cramTopicIds, payload.id];
             return true;
         }
         case 'course-practice':{ state.screen = 'course-practice'; return true; }

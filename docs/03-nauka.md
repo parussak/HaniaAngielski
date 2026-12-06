@@ -163,6 +163,15 @@ Wybór algorytmu (prosty harmonogram, SM-2, FSRS) jest świadomie odłożony. Ob
 Globalne fiszki obejmują też znane słówka; globalny quiz — poznane znaczenia i próbowane pytania; globalna gramatyka — tylko próbowane zadania. Przy zbyt małej puli opcji wymagane jest wpisanie. Globalne sesje nie zaliczają map i nie dają gwiazdek.
 
 ### Zakładka Gramatyka (D-74)
+### Naucz się na kartkówkę (D-82)
+
+Moduł, który ma tematy (`wordTopics` w `modul.json`, [format](format-materialow.md#tematy-kartkówki-d-82)), pokazuje na ekranie modułu przycisk „Naucz się na kartkówkę”. Ekran pozwala zaznaczyć jeden lub kilka tematów (nazwa i numer lekcji), pokazuje liczbę fiszek i rozwijaną listę haseł, a start jest możliwy dopiero po zaznaczeniu tematu. Zwykłe „Fiszki podstawa” i „Fiszki” działają jak wcześniej.
+
+- **Zestaw:** wszystkie hasła zaznaczonych tematów, także opanowane; hasło z kilku tematów jest raz. Podgląd i powtórka używają tej samej listy.
+- **Runda 1:** jedna sesja `flashcards` z całym zestawem w losowej kolejności, bez limitu 10 zadań. Sposób odpowiadania jak w innych fiszkach, także wpisywanie.
+- **Kolejne rundy:** po zakończeniu rundy podsumowanie pokazuje „opanowane X z N” i przycisk „Powtórz błędne (k)”. Runda to osobna sesja tylko z fiszkami błędnymi w poprzedniej, w nowej losowej kolejności, bez tej samej fiszki dwa razy z rzędu na styku rund. Kończy ją runda bez błędów. Ekran nauki pokazuje „Runda r · fiszka i z n · opanowane m z N”.
+- **Zasady:** bez gwiazdek, nagród i zaliczania map. Statusy słówek i trudności zmieniają się jak w zwykłych fiszkach (słówko poprawne od razu w kolejnej rundzie znów jest „znane”). Wybór tematów jest stanem ekranu i nie jest zapamiętywany.
+
 
 **Stan: wdrożone.** Kurs angielski ma 7 tematów (plik `public/content/angielski-hani/tematy-gramatyki.json`) i wszystkie 17 reguł ma przypisany temat. Kurs bez `grammarTopicsFile` pokazuje komunikat, że nie ma jeszcze tematów. Ekran nie był oglądany na telefonie.
 

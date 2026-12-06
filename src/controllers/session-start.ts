@@ -9,6 +9,7 @@ import { needsSectionPlans, prepareSectionPlans } from '../learning/section-plan
 import type { Selection, StartInput, StartPlan } from '../learning/start-plan.ts';
 import { planBeginLesson, planLegendary, planLessonAfterFinished, planStageReview, planStageReviewAction } from '../learning/start-lesson-plans.ts';
 import { isOwnedBy, unhandled } from '../app/actions.ts';
+import { planCramRound, planCramStart } from '../learning/start-cram-plans.ts';
 import { planCourseMode, planExtraTraining, planGrammarPractice, planMode, planReadingStart, planRitual } from '../learning/start-practice-plans.ts';
 /**
  * Jedyne, co kontroler rozpoczynania sesji widzi ze stanu: dane do odczytu (przez planery) oraz
@@ -20,6 +21,8 @@ export interface SessionStartState extends JourneyScope {
     selected: Module;
     selectedJourneyKey: string;
     introLessonId: string;
+    /** D-82: zaznaczone tematy kartkówki (tylko do odczytu przez planer). */
+    readonly cramTopicIds: readonly string[];
     answerMode: AnswerMode;
     previous: boolean;
     mode: Mode;
@@ -61,6 +64,7 @@ export function createSessionStartController(state: SessionStartState, { mutate,
             progress: state.progress, answerMode: state.answerMode, previous: state.previous, selected: state.selected,
             currentJourney: currentJourney(state), lastSession: state.lastSession,
             grammarTopicIds: new Set(state.courses.find(c => c.id === state.selectedCourseId)?.grammarTopics?.map(t => t.id)),
+            cramTopicIds: state.cramTopicIds,
         };
     }
     function applySelection(selection: Selection) {
@@ -108,6 +112,8 @@ export function createSessionStartController(state: SessionStartState, { mutate,
             case 'extra-training': await applyPlan(planExtraTraining(input(), payload)); return true;
             case 'mode': await applyPlan(planMode(input(), payload)); return true;
             case 'reading-start': await applyPlan(planReadingStart(input(), payload)); return true;
+            case 'cram-start': await applyPlan(planCramStart(input())); return true;
+            case 'cram-round': await applyPlan(planCramRound(input())); return true;
             default: return unhandled(action);
         }
     }

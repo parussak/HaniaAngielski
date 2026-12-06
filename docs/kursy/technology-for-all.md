@@ -17,6 +17,8 @@
 
 Wordlist ze s. 47 ma 95 pozycji. `Interested in` występuje w dwóch lekcjach, a `mobile` zapisano jako wariant hasła `mobile phone`. Dodano `too` z ramki Writing. Razem 94 fiszki, w tym 33 z ramek Vocabulary w trybie „Fiszki podstawowe”. Osiem pozycji z ramki telefonicznej ćwiczymy w etapie 3.4. `See you soon` i `See you later` oraz warianty z `he` i `she` są pokazane w przykładach. W ocenianych lukach warianty zależą od kontekstu.
 
+Tematy kartkówki (D-82) odpowiadają lekcjom z Wordlist na s. 47 (`wordTopics` w `modul.json`): 3.1 — 26 haseł, 3.2 — 17, 3.3 — 18, 3.4 — 10, 3.5 — 22, 3.6 — 2. `Interested in` stoi w Wordlist w 3.2 i w 3.5, więc należy do obu tematów. Nazwy tematów 3.2 („Out of class”) i 3.6 („also, own”) są roboczymi nazwami, bo strona nie podaje polskich tytułów. `Mobile` z lekcji 3.4 to istniejące hasło `mobile phone`. `Too` nie ma w Wordlist (dodane z ramki Writing), więc nie wchodzi do żadnego tematu.
+
 ## Pokrycie mapą
 
 | Zakres | Źródło | Wprowadzenie i praktyka na mapie `technology-for-all` |

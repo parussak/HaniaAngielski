@@ -6,7 +6,7 @@ import type { Course } from '../materials/model.ts';
 import type { ReportDraft } from '../learning/problem-report.ts';
 import type { TaskPreview } from '../learning/task-progress.ts';
 // Jedyna lista ekranów: typ `Screen` i przywracanie historii (`navigation.ts`) korzystają z niej obie.
-export const screens = ['home', 'setup', 'study', 'progress', 'backup', 'account', 'summary', 'map', 'lesson-intro', 'house', 'journeys', 'module-list', 'courses', 'course-practice', 'grammar', 'warmup'] as const;
+export const screens = ['home', 'setup', 'study', 'progress', 'backup', 'account', 'summary', 'map', 'lesson-intro', 'house', 'journeys', 'module-list', 'courses', 'course-practice', 'grammar', 'warmup', 'cram'] as const;
 export type Screen = typeof screens[number];
 // Transient application state only. Stored Progress and Backup formats are unchanged.
 export class AppState {
@@ -29,6 +29,8 @@ export class AppState {
     journeys: Journey[] = [];
     journeyIssues: JourneyIssue[] = [];
     selectedJourneyKey = '';
+    /** D-82: tematy zaznaczone do „Fiszek na kartkówkę”; stan ekranu, nie jest zapisywany. */
+    cramTopicIds: string[] = [];
     introLessonId = '';
     chosenDecoration = 'pillow';
     houseOverview = true;
