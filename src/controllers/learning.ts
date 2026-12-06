@@ -12,6 +12,7 @@ import {createSessionAnswerController,type AnswerState} from './session-answers.
 import type {SoundCue} from '../learning/sound-cues.ts';
 import {createSessionStartController,type SessionStartState} from './session-start.ts';
 import {createReadingController,type ReadingState} from './reading.ts';
+import type {CramMethod} from '../learning/cram.ts';
 import {unhandled} from '../app/actions.ts';
 import type {SettingChange} from '../app/form-payloads.ts';
 import {isCallOwnedBy,type OwnerCall} from '../app/action-payloads.ts';
@@ -26,6 +27,8 @@ export interface LearningState extends AnswerState, ReadingState, SessionStartSt
     readingShown?: ReadingState['readingShown'];
     // D-82: wybór tematów kartkówki zmienia tylko nawigacja (`cram-open`, `cram-toggle`).
     cramTopicIds: string[];
+    cramFrom: 'module' | 'map';
+    cramMethod: CramMethod;
 }
 interface LearningPorts {
     /** Ponowne wczytanie strony (w przeglądarce `location.reload`) — ponowienie ładowania map. */
@@ -89,7 +92,15 @@ export function createLearningController(state: LearningState, { mutate, schedul
             return true;
         }
         case 'cram-open':{
-            if (state.selected?.wordTopics?.length) { state.cramTopicIds = []; state.screen = 'cram'; }
+            if (state.selected?.wordTopics?.length) { state.cramTopicIds = []; state.cramFrom = 'module'; state.cramMethod = 'text'; state.screen = 'cram'; }
+            return true;
+        }
+        case 'cram-open-map':{
+            // Tematy należą do modułu mapy, z której Hania weszła, a nie do wcześniej wybranego modułu.
+            const module = state.modules.find(m => m.id === payload.id);
+            if (!module?.wordTopics?.length) return true;
+            if (courseKey(module) !== state.selectedCourseId) await courses.select(courseKey(module));
+            state.selected = module; state.cramTopicIds = []; state.cramFrom = 'map'; state.cramMethod = 'text'; state.screen = 'cram';
             return true;
         }
         case 'cram-toggle':{
@@ -180,6 +191,7 @@ export function createLearningController(state: LearningState, { mutate, schedul
     /** Ustawienie nauki odczytane przez granicę zdarzeń (`app/form-payloads.ts`). */
     function handleSettingsChange(change:SettingChange){
         if(change.kind==='answerMode')state.answerMode=change.value;
+        else if(change.kind==='cramMethod')state.cramMethod=change.value;
         else state.previous=change.checked;
     }
     return { handleAction,handleSettingsChange };

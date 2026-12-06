@@ -24,6 +24,7 @@ import { mapTrainingPool } from '../learning/training.ts';
 import {warmupView} from '../views/warmup.ts';
 import { trainingPreparationView } from '../views/training-preparation.ts';
 import {catInvitation} from '../views/cat-invitation.ts';
+import {cramFrameShown} from '../learning/cram.ts';
 import {moduleFinished} from '../learning/recall.ts';
 import { courseWeek } from '../learning/progress-overview.ts';
 export function createViews(state: AppState, sync: ProgressSync, syncLabel: () => string) {
@@ -31,19 +32,25 @@ export function createViews(state: AppState, sync: ProgressSync, syncLabel: () =
         const cat = state.catCatalog?.cats.find(c => c.id === id);
         return cat ? catView(state.catCatalog, { cat, mood: 'happy', frame: cat.happy }) : icon('cat');
     }
+    function teacherCat(id: string) {
+        const cat = state.catCatalog?.cats.find(c => c.id === id);
+        return cat ? catView(state.catCatalog, { cat, mood: 'teacher', frame: cat.teacher }) : icon('cat');
+    }
     function invitations(moduleId:string,map?:import('../learning/journey.ts').Journey){
         const m=state.modules.find(m=>m.id===moduleId)!;
         const ready=!state.journeyIssues.some(issue=>issue.moduleId===moduleId)&&moduleFinished(state.modules,state.journeys,m,state.progress);
         return {
             opening:catInvitation(decorativeCat('albert'),'Kocia rozgrzewka','Do 5 krótkich pytań z poznanego materiału. Rozruszaj łapki przed tą mapą!','module-ritual','Rozgrzej łapki',{kind:'opening',module:moduleId,journey:map?journeyKey(map):undefined}),
             finale:catInvitation(decorativeCat('krzywolap'),'Misja Kociego Mistrza',ready?'Wszystkie mapy za Tobą! Do 8 poznanych pytań, jeden mały finał i +1 ★.':'Dobrowolny finał otworzy się po ukończeniu wszystkich map tego modułu.','module-ritual',ready?'Podejmuję misję!':'Najpierw poznaj moduł',{kind:'finale',module:moduleId},'finale',!ready),
+            // D-82: ramka na końcu mapy; zawsze aktywna, także przed ukończeniem mapy.
+            cram:catInvitation(teacherCat('albert'),'Naucz się na kartkówkę','Wybierz tematy z kartkówki i poćwicz słówka.','cram-open-map','Wybierz tematy',{id:moduleId},'cram'),
         };
     }
     function mapView() {
         const j=currentJourney(state);
         if(!j)return '<h1>Kocia mapa</h1><p>Mapa jest chwilowo niedostępna. Twoje własne ćwiczenia nadal działają.</p>'+button('home','Moja nauka');
         const maps=courseJourneys(state).filter(v=>v.moduleId===j.moduleId),cards=invitations(j.moduleId,j);
-        return journeyView(j,state.progress,decorativeCat,currentCourse(state)?.id,{opening:cards.opening,...(journeyKey(maps.at(-1)!)===journeyKey(j)?{finale:cards.finale}:{})},state.modules.find(m=>m.id===j.moduleId));
+        return journeyView(j,state.progress,decorativeCat,currentCourse(state)?.id,{opening:cards.opening,...(journeyKey(maps.at(-1)!)===journeyKey(j)?{finale:cards.finale}:{}),...(cramFrameShown(state.modules.find(m=>m.id===j.moduleId),journeyKey(maps.at(-1)!)===journeyKey(j))?{cram:cards.cram}:{})},state.modules.find(m=>m.id===j.moduleId));
     }
     function introView() {
         const j=currentJourney(state),l=j&&lessons(j).find(l=>l.lesson.id===state.introLessonId)?.lesson,m=state.modules.find(m=>m.id===j?.moduleId);

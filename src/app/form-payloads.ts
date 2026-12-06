@@ -1,4 +1,5 @@
 import type {AnswerMode} from '../learning/model.ts';
+import type {CramMethod} from '../learning/cram.ts';
 /**
  * Granica zdarzeń formularzy i pól (D-78): jedyne miejsce, które czyta elementy DOM tych zdarzeń.
  * Kontrolery dostają typowane dane, nigdy element ani zdarzenie.
@@ -20,7 +21,8 @@ export interface ImportFile {
 /** Zmiana ustawienia nauki odczytana z pola formularza. */
 export type SettingChange =
     | { kind: 'answerMode'; value: AnswerMode }
-    | { kind: 'previous'; checked: boolean };
+    | { kind: 'previous'; checked: boolean }
+    | { kind: 'cramMethod'; value: CramMethod };
 
 /** Odczytuje formularz konta; `null`, gdy zdarzenie pochodzi z innego formularza. */
 export function readAccountSubmit(ev: SubmitEvent): AccountSubmit | null {
@@ -52,6 +54,7 @@ export function readSetting(target: EventTarget | null): SettingChange | null {
     const input = target as HTMLInputElement | null;
     if (!input) return null;
     if (input.name === 'answerMode') return { kind: 'answerMode', value: input.value as AnswerMode };
+    if (input.name === 'cramMethod' && ['text', 'choice', 'pairs'].includes(input.value)) return { kind: 'cramMethod', value: input.value as CramMethod };
     if (input.id === 'previous') return { kind: 'previous', checked: input.checked };
     return null;
 }

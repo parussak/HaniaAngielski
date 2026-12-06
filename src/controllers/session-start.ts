@@ -2,6 +2,7 @@ import type {Journey, JourneyIssue} from '../learning/journey.ts';
 import type {OwnerCall} from '../app/action-payloads.ts';
 import {journeyKey} from '../learning/journey.ts';
 import { currentJourney, courseModules, type JourneyScope } from '../app/selectors.ts';
+import type { CramMethod } from '../learning/cram.ts';
 import type { Screen } from '../app/state.ts';
 import { replaceActive } from '../learning/session.ts';
 import { type AnswerMode, type Mode, type Module, type Progress, type Session } from '../learning/model.ts';
@@ -23,6 +24,7 @@ export interface SessionStartState extends JourneyScope {
     introLessonId: string;
     /** D-82: zaznaczone tematy kartkówki (tylko do odczytu przez planer). */
     readonly cramTopicIds: readonly string[];
+    readonly cramMethod: CramMethod;
     answerMode: AnswerMode;
     previous: boolean;
     mode: Mode;
@@ -64,7 +66,7 @@ export function createSessionStartController(state: SessionStartState, { mutate,
             progress: state.progress, answerMode: state.answerMode, previous: state.previous, selected: state.selected,
             currentJourney: currentJourney(state), lastSession: state.lastSession,
             grammarTopicIds: new Set(state.courses.find(c => c.id === state.selectedCourseId)?.grammarTopics?.map(t => t.id)),
-            cramTopicIds: state.cramTopicIds,
+            cramTopicIds: state.cramTopicIds, cramMethod: state.cramMethod,
         };
     }
     function applySelection(selection: Selection) {

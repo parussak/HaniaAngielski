@@ -10,15 +10,15 @@ import {engineModule} from './fixtures/engine.ts';
 import {courseFixture} from './fixtures/course-materials.ts';
 
 function setup(confirm:(message:string)=>boolean=()=>true,topics=true){
- const state=new AppState(),course=courseFixture().courses[0],module=engineModule('cram-unit',course.id);
+ const state=new AppState(),course=courseFixture().courses[0],module=engineModule('cram-unit',course.id),other=engineModule('other-unit',course.id);
  module.wordTopics=topics?[{id:'a',title:'Pierwszy',lesson:'1.1',wordIds:['word-0','word-1','word-2']},{id:'b',title:'Drugi',wordIds:['word-2','word-3']}]:undefined;
- state.modules=[module];state.selected=module;course.moduleIds=[module.id];state.courses=[course];state.selectedCourseId=course.id;state.screen='setup';
+ state.modules=[module,other];state.selected=module;course.moduleIds=[module.id,other.id];state.courses=[course];state.selectedCourseId=course.id;state.screen='setup';
  let saves=0;
  const controller=createLearningController(state,{
   courses:{select:async()=>false,restore:async()=>{},followSession:async()=>{}},scheduleReviewMigration:()=>{},reload:()=>{},confirm,
   mutate:async(change:(p:Progress)=>void)=>{const draft=structuredClone(state.progress);change(draft);state.progress=draft;saves++;},
  });
- return {state,controller,saves:()=>saves};
+ return {state,controller,saves:()=>saves,other};
 }
 
 test('moduł bez tematów nie otwiera ekranu kartkówki',async()=>{
@@ -79,4 +79,40 @@ test('kolejna runda zaczyna się z podsumowania i zawiera tylko błędne fiszki'
  const s=f.state.progress.active!;
  assert.equal(f.state.screen,'study');assert.deepEqual(s.cram,{round:2,total:3});assert.equal(s.items.length,1);
  assert.equal(s.items[0].key,f.state.lastSession.repeatKeys[0]);
+});
+
+test('wejście z mapy otwiera tematy modułu tej mapy, nawet gdy wybrany jest inny moduł, i pamięta powrót na mapę',async()=>{
+ const f=setup();f.state.selected=f.other;f.state.screen='map';f.state.cramTopicIds=['stary'];
+ await f.controller.handleAction('cram-open-map',{id:'cram-unit'});
+ assert.equal(f.state.screen,'cram');assert.equal(f.state.selected.id,'cram-unit');
+ assert.deepEqual(f.state.cramTopicIds,[]);assert.equal(f.state.cramFrom,'map');
+ await f.controller.handleAction('cram-toggle',{id:'a'});
+ assert.deepEqual(f.state.cramTopicIds,['a']);
+});
+
+test('wejście z mapy ignoruje moduł bez tematów albo nieznany; wejście z modułu pamięta moduł',async()=>{
+ const f=setup();f.state.screen='map';
+ await f.controller.handleAction('cram-open-map',{id:'other-unit'});
+ await f.controller.handleAction('cram-open-map',{id:'brak'});
+ assert.equal(f.state.screen,'map');assert.equal(f.state.selected.id,'cram-unit');
+ f.state.cramFrom='map';await f.controller.handleAction('cram-open');
+ assert.equal(f.state.screen,'cram');assert.equal(f.state.cramFrom,'module');
+});
+
+test('sposób ćwiczenia: domyślnie wpisywanie, zmiana z ekranu, start przekazuje wybór',async()=>{
+ const f=setup();
+ assert.equal(f.state.cramMethod,'text');
+ await f.controller.handleAction('cram-open');
+ f.controller.handleSettingsChange({kind:'cramMethod',value:'pairs'});
+ assert.equal(f.state.cramMethod,'pairs');assert.equal(f.state.answerMode,'mixed');
+ await f.controller.handleAction('cram-toggle',{id:'a'});
+ await f.controller.handleAction('cram-start');
+ const s=f.state.progress.active!;
+ assert.equal(s.cram?.method,'pairs');assert.ok(s.items.every(i=>i.input==='choice'));
+});
+
+test('wejście do kartkówki przywraca domyślne wpisywanie',async()=>{
+ const f=setup();f.state.cramMethod='pairs';
+ await f.controller.handleAction('cram-open');
+ assert.equal(f.state.cramMethod,'text');
 });

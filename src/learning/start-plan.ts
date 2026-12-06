@@ -1,4 +1,5 @@
 import type { Journey, JourneyIssue } from './journey.ts';
+import type { CramMethod } from './cram.ts';
 import type { AnswerMode, Mode, Module, Progress, Session } from './model.ts';
 
 /**
@@ -44,6 +45,8 @@ export interface StartInput {
     grammarTopicIds: ReadonlySet<string>;
     /** D-82: tematy zaznaczone na ekranie „Naucz się na kartkówkę”. */
     cramTopicIds?: readonly string[];
+    /** D-83: sposób ćwiczenia kartkówki; bez niego obowiązuje `answerMode`. */
+    cramMethod?: CramMethod;
 }
 
 export const newSessionConfirm = 'Nowa sesja zastąpi niedokończoną sesję. Zakończone wyniki pozostaną zachowane. Kontynuować?';

@@ -1,4 +1,5 @@
 import type {Journey, JourneyIssue} from '../learning/journey.ts';
+import type { CramMethod } from '../learning/cram.ts';
 import type { CatCatalog } from '../cats.ts';
 import { emptyProgress, type AnswerMode, type Backup, type Mode, type Module, type Progress, type Session } from '../learning/model.ts';
 import type { AccountUser } from '../firebase.ts';
@@ -31,6 +32,10 @@ export class AppState {
     selectedJourneyKey = '';
     /** D-82: tematy zaznaczone do „Fiszek na kartkówkę”; stan ekranu, nie jest zapisywany. */
     cramTopicIds: string[] = [];
+    /** Skąd Hania weszła do kartkówki: od tego zależy, dokąd prowadzi „wstecz”. */
+    cramFrom: 'module' | 'map' = 'module';
+    /** D-83: sposób ćwiczenia na ekranie kartkówki; osobno od `answerMode` innych ekranów. */
+    cramMethod: CramMethod = 'text';
     introLessonId = '';
     chosenDecoration = 'pillow';
     houseOverview = true;

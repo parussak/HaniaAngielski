@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import {engineModule} from './fixtures/engine.ts';
 import {validateModules} from '../src/content-validation.ts';
 import {emptyProgress,keyFor,type Module,type Progress,type Session} from '../src/learning/model.ts';
-import {cramFailed,cramMastered,cramWords,makeCramRound,makeCramSession} from '../src/learning/cram.ts';
+import {cramFailed,cramFrameShown,cramMastered,cramWords,makeCramRound,makeCramSession} from '../src/learning/cram.ts';
 import {planCramRound,planCramStart} from '../src/learning/start-cram-plans.ts';
 import type {StartInput} from '../src/learning/start-plan.ts';
 import {next,recordAnswer} from '../src/learning/session.ts';
@@ -185,4 +185,32 @@ test('Technology: lekcje 3.1, 3.3 i 3.5 razem dają zestaw bez duplikatów, a `i
 
 test('Technology: `mobile` z lekcji 3.4 to istniejące hasło `mobile phone`',()=>{
  assert.ok(lesson('3.4').wordIds.includes('mobile-phone'));
+});
+
+// Ramka na końcu mapy: tylko moduł z tematami i tylko ostatnia mapa modułu.
+test('ramka kartkówki na mapie: moduł z tematami i ostatnia mapa modułu',()=>{
+ assert.equal(cramFrameShown(m,true),true);
+ assert.equal(cramFrameShown(m,false),false);
+ assert.equal(cramFrameShown({...m,wordTopics:undefined},true),false);
+ assert.equal(cramFrameShown({...m,wordTopics:[]},true),false);
+ assert.equal(cramFrameShown(undefined,true),false);
+});
+
+test('planer startu używa wybranego sposobu kartkówki, a bez wyboru dotychczasowego trybu odpowiedzi',()=>{
+ const pairs=planCramStart(input({cramTopicIds:['a'],cramMethod:'pairs'}));
+ assert.equal(pairs.kind==='open'&&pairs.session.cram?.method,'pairs');
+ const text=planCramStart(input({cramTopicIds:['a'],cramMethod:'text',answerMode:'choice'}));
+ assert.ok(text.kind==='open'&&text.session.items.every(i=>i.input==='text'));
+ const legacy=planCramStart(input({cramTopicIds:['a'],answerMode:'choice'}));
+ assert.ok(legacy.kind==='open'&&legacy.session.items.every(i=>i.input==='choice'));
+});
+
+test('planer rundy błędów trzyma sposób poprzedniej rundy, nie bieżący wybór na ekranie',()=>{
+ const p=emptyProgress(),first=makeCramSession(modules,m,['a'],'pairs')!;
+ const done=finish(p,first,2);
+ const plan=planCramRound(input({lastSession:done,cramMethod:'text',answerMode:'text'}));
+ assert.ok(plan.kind==='open'&&plan.session.cram?.method==='pairs'&&plan.session.items.every(i=>i.input==='choice'));
+ const typed=finish(emptyProgress(),makeCramSession(modules,m,['a'],'text')!,2);
+ const again=planCramRound(input({lastSession:typed,cramMethod:'pairs'}));
+ assert.ok(again.kind==='open'&&again.session.cram?.method===undefined&&again.session.items.every(i=>i.input==='text'));
 });

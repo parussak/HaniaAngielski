@@ -164,7 +164,7 @@ export interface Session {
     lessonRewarded?: true;
     scope?: { kind: 'course'; courseId: string };
     /** D-82: runda „Fiszek na kartkówkę”; `total` to wielkość całego zestawu, nie tej rundy. */
-    cram?: { round: number; total: number };
+    cram?: { round: number; total: number; method?: 'pairs' };
     training?: { kind: 'map' | 'extra'; rewarded?: boolean };
     stageReview?: {
         id: string;

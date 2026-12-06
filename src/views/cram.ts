@@ -27,10 +27,12 @@ export function cramView(state: Readonly<AppState>) {
     const preview = words.length
         ? `<p role="status" class="cram-count"><strong>${cards(words.length)}</strong> z: ${e(chosenNames.join(', '))}</p><details class="cram-words"><summary>Zobacz wszystkie hasła (${words.length})</summary><ul>${words.map(w => `<li><span lang="${e(lang)}">${e(w.back)}</span> — ${e(w.front)}</li>`).join('')}</ul></details>`
         : '<p role="status" class="cram-count">Zaznacz co najmniej jeden temat, żeby zobaczyć fiszki.</p>';
-    const modes = ([['choice', 'Wybieram odpowiedź'], ['text', 'Wpisuję odpowiedź'], ['mixed', 'Trochę wybieram, trochę wpisuję']] as const)
-        .map(([v, l]) => `<label><input type="radio" name="answerMode" value="${v}" ${state.answerMode === v ? 'checked' : ''}><span>${l}</span></label>`).join('');
-    return `<button class="back" ${act('module', { id: module.id })}>← ${e(module.name)}</button><div class="eyebrow">MODUŁ ${module.order} · KARTKÓWKA</div><h1>Naucz się na kartkówkę</h1><p class="lead">Zaznacz tematy z zapowiedzi nauczyciela. Przećwiczysz wszystkie ich fiszki, a błędne wrócą w kolejnych rundach.</p>
-<section class="panel"><fieldset><legend>Tematy</legend><ul class="cram-topics">${list}</ul></fieldset>${preview}<fieldset><legend>Sposób odpowiadania</legend><div class="segmented">${modes}</div></fieldset>${words.length ? button('cram-start', 'Zaczynam →') : '<button class="primary" type="button" disabled>Zaczynam →</button>'}</section>`;
+    // D-83: trzy sposoby; wybór zapisuje się w `cramMethod`, nie w `answerMode` innych ekranów.
+    const modes = ([['text', 'Wpisuję ręcznie'], ['choice', 'Wybieram odpowiedź'], ['pairs', 'Dobieram w pary']] as const)
+        .map(([v, l]) => `<label><input type="radio" name="cramMethod" value="${v}" ${state.cramMethod === v ? 'checked' : ''}><span>${l}</span></label>`).join('');
+    const back = state.cramFrom === 'map' ? `<button class="back" ${act('map', { id: module.id, journey: state.selectedJourneyKey })}>← Mapa</button>` : `<button class="back" ${act('module', { id: module.id })}>← ${e(module.name)}</button>`;
+    return `${back}<div class="eyebrow">MODUŁ ${module.order} · KARTKÓWKA</div><h1>Naucz się na kartkówkę</h1><p class="lead">Zaznacz tematy z zapowiedzi nauczyciela. Przećwiczysz wszystkie ich fiszki, a błędne wrócą w kolejnych rundach.</p>
+<section class="panel"><fieldset><legend>Tematy</legend><ul class="cram-topics">${list}</ul></fieldset>${preview}<fieldset><legend>Sposób ćwiczenia</legend><div class="segmented">${modes}</div></fieldset>${words.length ? button('cram-start', 'Zaczynam →') : '<button class="primary" type="button" disabled>Zaczynam →</button>'}</section>`;
 }
 
 /** Pasek rundy w ekranie nauki: numer rundy, bieżąca fiszka i opanowane względem całości. */

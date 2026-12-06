@@ -168,8 +168,10 @@ Globalne fiszki obejmują też znane słówka; globalny quiz — poznane znaczen
 Moduł, który ma tematy (`wordTopics` w `modul.json`, [format](format-materialow.md#tematy-kartkówki-d-82)), pokazuje na ekranie modułu przycisk „Naucz się na kartkówkę”. Ekran pozwala zaznaczyć jeden lub kilka tematów (nazwa i numer lekcji), pokazuje liczbę fiszek i rozwijaną listę haseł, a start jest możliwy dopiero po zaznaczeniu tematu. Zwykłe „Fiszki podstawa” i „Fiszki” działają jak wcześniej.
 
 - **Zestaw:** wszystkie hasła zaznaczonych tematów, także opanowane; hasło z kilku tematów jest raz. Podgląd i powtórka używają tej samej listy.
-- **Runda 1:** jedna sesja `flashcards` z całym zestawem w losowej kolejności, bez limitu 10 zadań. Sposób odpowiadania jak w innych fiszkach, także wpisywanie.
+- **Runda 1:** jedna sesja `flashcards` z całym zestawem w losowej kolejności, bez limitu 10 zadań. Sposób ćwiczenia wybiera Hania (D-83, niżej).
 - **Kolejne rundy:** po zakończeniu rundy podsumowanie pokazuje „opanowane X z N” i przycisk „Powtórz błędne (k)”. Runda to osobna sesja tylko z fiszkami błędnymi w poprzedniej, w nowej losowej kolejności, bez tej samej fiszki dwa razy z rzędu na styku rund. Kończy ją runda bez błędów. Ekran nauki pokazuje „Runda r · fiszka i z n · opanowane m z N”.
+- **Wejście z mapy (D-83):** na dole ostatniej mapy modułu z tematami stoi ramka „Naucz się na kartkówkę” (Albert z książką) z przyciskiem „Wybierz tematy”. Jest aktywna zawsze, także przed ukończeniem mapy. Otwiera wybór tematów modułu tej mapy, a „← Mapa” wraca na mapę. Przycisk na ekranie modułu działa jak dotąd.
+- **Sposób ćwiczenia (D-83):** „Wpisuję ręcznie” (domyślnie), „Wybieram odpowiedź”, „Dobieram w pary”. Wpisywanie i wybór są bezwarunkowe dla całego zestawu. Pary to plansze „Dobierz w pary” po 3 (reszta 2 → plansza z 2, reszta 1 → 2+2; jedno hasło albo niemożliwa do ułożenia plansza → fiszka z wyborem), a hasła z takim samym tłumaczeniem nie stoją na jednej planszy. Runda błędów ćwiczy tym samym sposobem, także w parach. Hasła z tej samej planszy liczą się osobno w „opanowane m z N”.
 - **Zasady:** bez gwiazdek, nagród i zaliczania map. Statusy słówek i trudności zmieniają się jak w zwykłych fiszkach (słówko poprawne od razu w kolejnej rundzie znów jest „znane”). Wybór tematów jest stanem ekranu i nie jest zapamiętywany.
 
 
