@@ -1,0 +1,47 @@
+[
+  {
+    "id": "comparative",
+    "title": "Stopień wyższy",
+    "explanation": "Porównujesz dwie rzeczy? Do krótkiego przymiotnika dodaj -er. Przed długim, takim jak exciting, postaw more. Gdy mówisz, od czego coś jest szybsze lub ciekawsze, użyj than (niż).",
+    "examples": [
+      "A bike is faster than a tortoise. — Rower jest szybszy niż żółw.",
+      "Kayaking is more exciting than walking. — Pływanie kajakiem jest bardziej ekscytujące niż chodzenie."
+    ],
+    "source": "Podręcznik, s. 55 i 57. Zeszyt ćwiczeń, s. 33–34.",
+    "grammarTopicId": "comparative"
+  },
+  {
+    "id": "superlative",
+    "title": "Stopień najwyższy",
+    "explanation": "Wybierasz jednego rekordzistę z całej grupy. Użyj the i krótkiego przymiotnika z -est. Przy długim postaw the most przed przymiotnikiem.",
+    "examples": [
+      "Maja is the fastest of us all. — Maja jest najszybsza z nas wszystkich.",
+      "This is the most beautiful island in the lake. — To najpiękniejsza wyspa na jeziorze."
+    ],
+    "source": "Podręcznik, s. 55 i 57. Zeszyt ćwiczeń, s. 33–34.",
+    "grammarTopicId": "superlative"
+  },
+  {
+    "id": "adjective-spelling",
+    "title": "Pisownia przy stopniowaniu",
+    "explanation": "Po końcowym e dopisz tylko -r lub -st. Jeśli przed y stoi spółgłoska, zmień y na i i dodaj -er lub -est. W krótkich słowach takich jak big i hot podwój ostatnią spółgłoskę po jednej krótkiej samogłosce.",
+    "examples": [
+      "nice → nicer → the nicest — miły, milszy, najmilszy",
+      "easy → easier → the easiest — łatwy, łatwiejszy, najłatwiejszy",
+      "big → bigger → the biggest — duży, większy, największy"
+    ],
+    "source": "Podręcznik, s. 55 i 57. Zeszyt ćwiczeń, s. 33–34.",
+    "grammarTopicId": "adjective-spelling"
+  },
+  {
+    "id": "adjective-irregular",
+    "title": "Stopniowanie nieregularne",
+    "explanation": "Good i bad zmieniają się w zupełnie inne słowa. Porównując dwie rzeczy, użyj better lub worse. Gdy wybierasz najlepszą albo najgorszą w grupie, użyj the best lub the worst.",
+    "examples": [
+      "good → better → the best — dobry, lepszy, najlepszy",
+      "bad → worse → the worst — zły, gorszy, najgorszy"
+    ],
+    "source": "Podręcznik, s. 55 i 57. Zeszyt ćwiczeń, s. 33–34.",
+    "grammarTopicId": "adjective-irregular"
+  }
+]

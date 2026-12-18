@@ -1,0 +1,670 @@
+{
+  "version": 1,
+  "moduleId": "unit-4-big-world",
+  "id": "big-world",
+  "title": "Wielka podróż",
+  "stages": [
+    {
+      "id": "world-1",
+      "title": "4.1 · Odkrywamy świat",
+      "cat": "olus",
+      "illustration": "illustrations/word-beach.svg",
+      "lessons": [
+        {
+          "id": "world-1",
+          "title": "Nad wodą",
+          "intro": "Rozpoznaj miejsca na trasie wakacyjnej wyprawy.",
+          "wordIds": [
+            "beach",
+            "lake",
+            "river",
+            "sea",
+            "island",
+            "waterfall"
+          ],
+          "exerciseIds": [
+            "world-1-1",
+            "world-1-2"
+          ],
+          "ruleIds": []
+        },
+        {
+          "id": "world-2",
+          "title": "Z miasta w góry",
+          "intro": "Odszukaj góry, pustynię i las.",
+          "wordIds": [
+            "city",
+            "town",
+            "forest",
+            "mountain",
+            "volcano",
+            "desert"
+          ],
+          "exerciseIds": [
+            "world-2-1",
+            "world-2-2"
+          ],
+          "ruleIds": []
+        },
+        {
+          "id": "world-3",
+          "title": "Koci trening",
+          "intro": "Poćwicz poznane już słowa i zadania z tej mapy i wcześniejszych map kursu.",
+          "wordIds": [],
+          "exerciseIds": [],
+          "ruleIds": [],
+          "role": "training",
+          "targetCount": 8
+        },
+        {
+          "id": "world-4",
+          "title": "Co robisz w wakacje?",
+          "intro": "Dobierz aktywność do miejsca.",
+          "wordIds": [
+            "go-on-holiday",
+            "go-skiing",
+            "go-swimming",
+            "kayak",
+            "surf",
+            "between"
+          ],
+          "exerciseIds": [
+            "world-4-1",
+            "world-4-2"
+          ],
+          "ruleIds": []
+        },
+        {
+          "id": "world-5",
+          "title": "Zagadki z mapy",
+          "intro": "Przeczytaj wskazówki i odgadnij miejsce.",
+          "wordIds": [
+            "island",
+            "town",
+            "volcano"
+          ],
+          "exerciseIds": [
+            "world-5-1",
+            "world-5-2",
+            "world-5-3",
+            "world-5-4",
+            "world-5-5"
+          ],
+          "ruleIds": []
+        }
+      ]
+    },
+    {
+      "id": "world-2",
+      "title": "4.2 · Co jest ciekawsze?",
+      "cat": "maja",
+      "illustration": "illustrations/word-go-for-a-swim.svg",
+      "lessons": [
+        {
+          "id": "world-6",
+          "title": "Pary przeciwieństw",
+          "intro": "Połącz przeciwieństwa i porównaj ceny.",
+          "wordIds": [
+            "cheap",
+            "expensive",
+            "high",
+            "low",
+            "easy",
+            "difficult"
+          ],
+          "exerciseIds": [
+            "world-6-1",
+            "world-6-2"
+          ],
+          "ruleIds": [
+            "comparative"
+          ]
+        },
+        {
+          "id": "world-7",
+          "title": "Koci trening",
+          "intro": "Poćwicz poznane już słowa i zadania z tej mapy i wcześniejszych map kursu.",
+          "wordIds": [],
+          "exerciseIds": [],
+          "ruleIds": [],
+          "role": "training",
+          "targetCount": 8
+        },
+        {
+          "id": "world-8",
+          "title": "Na ściance",
+          "intro": "Porównuj dwie trasy za pomocą than.",
+          "wordIds": [
+            "climbing-wall",
+            "climb",
+            "safe",
+            "dangerous",
+            "activity-centre",
+            "down"
+          ],
+          "exerciseIds": [
+            "world-8-1",
+            "world-8-2"
+          ],
+          "ruleIds": [
+            "comparative"
+          ]
+        },
+        {
+          "id": "world-9",
+          "title": "Więcej emocji",
+          "intro": "Użyj more z długimi przymiotnikami.",
+          "wordIds": [
+            "boring",
+            "exciting",
+            "go-cycling",
+            "go-kayaking",
+            "good-fun"
+          ],
+          "exerciseIds": [
+            "world-9-1",
+            "world-9-2",
+            "world-9-3"
+          ],
+          "ruleIds": [
+            "comparative"
+          ]
+        },
+        {
+          "id": "world-10",
+          "title": "Zmieniamy końcówki",
+          "intro": "Zwróć uwagę na ostatnie litery przymiotnika.",
+          "wordIds": [
+            "hot",
+            "long",
+            "slow",
+            "cycle",
+            "ticket"
+          ],
+          "exerciseIds": [
+            "world-10-1",
+            "world-10-2",
+            "world-10-3"
+          ],
+          "ruleIds": [
+            "adjective-spelling"
+          ]
+        },
+        {
+          "id": "world-11",
+          "title": "Koci trening",
+          "intro": "Poćwicz poznane już słowa i zadania z tej mapy i wcześniejszych map kursu.",
+          "wordIds": [],
+          "exerciseIds": [],
+          "ruleIds": [],
+          "role": "training",
+          "targetCount": 8
+        },
+        {
+          "id": "world-12",
+          "title": "Lepiej czy gorzej?",
+          "intro": "Porównaj wyniki i poznaj dwie nieregularne formy.",
+          "wordIds": [
+            "bad",
+            "better",
+            "worse",
+            "agree",
+            "next",
+            "japanese"
+          ],
+          "exerciseIds": [
+            "world-12-1",
+            "world-12-2"
+          ],
+          "ruleIds": [
+            "adjective-irregular"
+          ]
+        },
+        {
+          "id": "world-13",
+          "title": "Jeszcze jeden krok!",
+          "intro": "Pomóż Mai wejść na ściankę i dodaj jej otuchy.",
+          "wordIds": [
+            "arm",
+            "hand",
+            "leg",
+            "left",
+            "hair",
+            "hold-on",
+            "no-way",
+            "well-done"
+          ],
+          "exerciseIds": [
+            "world-13-1"
+          ],
+          "ruleIds": []
+        }
+      ]
+    },
+    {
+      "id": "world-3",
+      "title": "4.3 · W zoo",
+      "cat": "felix",
+      "illustration": "illustrations/word-all-over-the-world.svg",
+      "lessons": [
+        {
+          "id": "world-14",
+          "title": "Kto wygrywa wyścig?",
+          "intro": "Wskaż rekordzistę w grupie zwierząt.",
+          "wordIds": [
+            "fast",
+            "strong",
+            "funny",
+            "friendly",
+            "kind",
+            "beautiful"
+          ],
+          "exerciseIds": [
+            "world-14-1",
+            "world-14-2"
+          ],
+          "ruleIds": [
+            "superlative"
+          ]
+        },
+        {
+          "id": "world-15",
+          "title": "Koci trening",
+          "intro": "Poćwicz poznane już słowa i zadania z tej mapy i wcześniejszych map kursu.",
+          "wordIds": [],
+          "exerciseIds": [],
+          "ruleIds": [],
+          "role": "training",
+          "targetCount": 8
+        },
+        {
+          "id": "world-16",
+          "title": "Pod okiem opiekuna",
+          "intro": "Opisz mieszkańców zoo za pomocą the most.",
+          "wordIds": [
+            "zoo-keeper",
+            "intelligent",
+            "penguin",
+            "python",
+            "cute",
+            "african"
+          ],
+          "exerciseIds": [
+            "world-16-1",
+            "world-16-2"
+          ],
+          "ruleIds": [
+            "superlative"
+          ]
+        },
+        {
+          "id": "world-17",
+          "title": "Najlepszy dzień",
+          "intro": "Porównaj wszystkie dni wycieczki.",
+          "wordIds": [
+            "best",
+            "worst",
+            "warm",
+            "in-the-wild"
+          ],
+          "exerciseIds": [
+            "world-17-1",
+            "world-17-2",
+            "world-17-3"
+          ],
+          "ruleIds": [
+            "adjective-irregular",
+            "superlative"
+          ]
+        },
+        {
+          "id": "world-18",
+          "title": "Kto jest najzabawniejszy?",
+          "intro": "Sprawdź pisownię form z -est.",
+          "wordIds": [
+            "friendly",
+            "funny",
+            "cute"
+          ],
+          "exerciseIds": [
+            "world-18-1",
+            "world-18-2",
+            "world-18-3",
+            "world-18-4"
+          ],
+          "ruleIds": [
+            "adjective-spelling"
+          ]
+        },
+        {
+          "id": "world-19",
+          "title": "Koci trening",
+          "intro": "Poćwicz poznane już słowa i zadania z tej mapy i wcześniejszych map kursu.",
+          "wordIds": [],
+          "exerciseIds": [],
+          "ruleIds": [],
+          "role": "training",
+          "targetCount": 8
+        },
+        {
+          "id": "world-20",
+          "title": "Dwa zwierzęta czy całe zoo?",
+          "intro": "Szukaj wskazówek than oraz of all.",
+          "wordIds": [
+            "python",
+            "penguin"
+          ],
+          "exerciseIds": [
+            "world-20-1",
+            "world-20-2",
+            "world-20-3",
+            "world-20-4",
+            "world-20-5",
+            "world-20-6"
+          ],
+          "ruleIds": [
+            "comparative",
+            "superlative"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world-4",
+      "title": "4.4 · Co o tym myślisz?",
+      "cat": "albert",
+      "illustration": "illustrations/tech-tv.png",
+      "lessons": [
+        {
+          "id": "world-21",
+          "title": "Wieczór filmowy",
+          "intro": "Zapytaj o film i opowiedz, co lubisz.",
+          "wordIds": [
+            "action-film",
+            "cartoon",
+            "remote",
+            "prefer",
+            "especially",
+            "whats-your-favourite-film",
+            "my-favourite-film-is-cats",
+            "what-about-you",
+            "i-like-it-a-lot"
+          ],
+          "exerciseIds": [
+            "world-21-1"
+          ],
+          "ruleIds": []
+        },
+        {
+          "id": "world-22",
+          "title": "Masz rację!",
+          "intro": "Wyraź opinię o kreskówce i jej bohaterach.",
+          "wordIds": [
+            "hedgehog",
+            "pet-rabbit",
+            "i-think-so",
+            "thats-true",
+            "so-what",
+            "what-do-you-think-of-cartoons",
+            "in-my-opinion-they-are-a-bit-silly",
+            "i-think-this-film-is-more-exciting",
+            "youre-right-theyre-silly"
+          ],
+          "exerciseIds": [
+            "world-22-1"
+          ],
+          "ruleIds": []
+        },
+        {
+          "id": "world-23",
+          "title": "Koci trening",
+          "intro": "Poćwicz poznane już słowa i zadania z tej mapy i wcześniejszych map kursu.",
+          "wordIds": [],
+          "exerciseIds": [],
+          "ruleIds": [],
+          "role": "training",
+          "targetCount": 8
+        },
+        {
+          "id": "world-24",
+          "title": "Co dziś oglądamy?",
+          "intro": "Pomóż Mai i Albertowi dokończyć rozmowę.",
+          "wordIds": [],
+          "exerciseIds": [
+            "movie-night--gap-1",
+            "movie-night--gap-2",
+            "movie-night--gap-3",
+            "movie-night--gap-4",
+            "movie-night--gap-5",
+            "movie-night--gap-6"
+          ],
+          "ruleIds": []
+        }
+      ]
+    },
+    {
+      "id": "world-5",
+      "title": "4.5 · Rekordy świata",
+      "cat": "krzywolap",
+      "illustration": "illustrations/word-all-over-the-world.svg",
+      "lessons": [
+        {
+          "id": "world-25",
+          "title": "Mierzymy i liczymy",
+          "intro": "Poznaj jednostki długości i czasu oraz miejsca bicia rekordów.",
+          "wordIds": [
+            "metre",
+            "centimetre",
+            "minute",
+            "second",
+            "building",
+            "pyramid",
+            "swimming-pool",
+            "tree-house",
+            "world-record"
+          ],
+          "exerciseIds": [
+            "world-25-1"
+          ],
+          "ruleIds": []
+        },
+        {
+          "id": "world-26",
+          "title": "Mali i wielcy",
+          "intro": "Poznaj bohaterów następnej czytanki.",
+          "wordIds": [
+            "giant",
+            "humans",
+            "kill",
+            "old",
+            "parachute",
+            "safe",
+            "snake",
+            "tortoise",
+            "young"
+          ],
+          "exerciseIds": [
+            "world-26-1"
+          ],
+          "ruleIds": []
+        },
+        {
+          "id": "world-27",
+          "title": "Koci trening",
+          "intro": "Poćwicz poznane już słowa i zadania z tej mapy i wcześniejszych map kursu.",
+          "wordIds": [],
+          "exerciseIds": [],
+          "ruleIds": [],
+          "role": "training",
+          "targetCount": 8
+        },
+        {
+          "id": "world-28",
+          "title": "Rekord na wodzie",
+          "intro": "Przeczytaj opowieść o trzech kotach i sprawdź, czy uda im się pobić rekord.",
+          "wordIds": [],
+          "exerciseIds": [
+            "boat-tower--q1",
+            "boat-tower--q2",
+            "boat-tower--q3",
+            "boat-tower--q4",
+            "boat-tower--q5"
+          ],
+          "ruleIds": []
+        }
+      ]
+    },
+    {
+      "id": "world-6",
+      "title": "4.6 · Mój najlepszy przyjaciel",
+      "cat": "maja",
+      "illustration": "illustrations/tech-happy.png",
+      "lessons": [
+        {
+          "id": "world-29",
+          "title": "Co nas łączy?",
+          "intro": "Powiedz, co oboje lubicie i w czym jesteście podobni.",
+          "wordIds": [
+            "both",
+            "similar",
+            "snow",
+            "kind",
+            "friendly"
+          ],
+          "exerciseIds": [
+            "world-29-1",
+            "world-29-2",
+            "world-29-3"
+          ],
+          "ruleIds": []
+        },
+        {
+          "id": "world-30",
+          "title": "Portret przyjaciela",
+          "intro": "Ułóż opis w trzech częściach. Przedstaw przyjaciela, pokaż podobieństwa i wskaż różnice.",
+          "wordIds": [
+            "best",
+            "funny"
+          ],
+          "exerciseIds": [
+            "world-30-1",
+            "world-30-2",
+            "world-30-3",
+            "world-30-4",
+            "world-30-5",
+            "world-30-6"
+          ],
+          "ruleIds": [
+            "comparative",
+            "adjective-spelling"
+          ]
+        },
+        {
+          "id": "world-31",
+          "title": "Koci trening",
+          "intro": "Poćwicz poznane już słowa i zadania z tej mapy i wcześniejszych map kursu.",
+          "wordIds": [],
+          "exerciseIds": [],
+          "ruleIds": [],
+          "role": "training",
+          "targetCount": 8
+        }
+      ]
+    },
+    {
+      "id": "world-7",
+      "title": "Powtórka · Wielka wyprawa",
+      "cat": "olus",
+      "illustration": "illustrations/word-beach.svg",
+      "lessons": [
+        {
+          "id": "world-32",
+          "title": "Dokąd jedziemy?",
+          "intro": "Wybierz miejsca i aktywności na ostatni dzień wyprawy.",
+          "wordIds": [
+            "mountain",
+            "river",
+            "lake",
+            "forest",
+            "go-skiing",
+            "surf"
+          ],
+          "exerciseIds": [
+            "world-32-1",
+            "world-32-2"
+          ],
+          "ruleIds": []
+        },
+        {
+          "id": "world-33",
+          "title": "Wybierz trasę",
+          "intro": "Porównaj ceny, trudność i bezpieczeństwo.",
+          "wordIds": [
+            "cheap",
+            "dangerous"
+          ],
+          "exerciseIds": [
+            "world-33-1",
+            "world-33-2",
+            "world-33-3",
+            "world-33-4",
+            "world-33-5",
+            "world-33-6"
+          ],
+          "ruleIds": [
+            "comparative",
+            "superlative",
+            "adjective-spelling",
+            "adjective-irregular"
+          ]
+        },
+        {
+          "id": "world-34",
+          "title": "Dwie wyspy",
+          "intro": "Pomóż Mai i Albertowi dokończyć rozmowę.",
+          "wordIds": [],
+          "exerciseIds": [
+            "island-trip--gap-1",
+            "island-trip--gap-2",
+            "island-trip--gap-3",
+            "island-trip--gap-4",
+            "island-trip--gap-5",
+            "island-trip--gap-6"
+          ],
+          "ruleIds": []
+        },
+        {
+          "id": "world-35",
+          "title": "Koci trening",
+          "intro": "Poćwicz poznane już słowa i zadania z tej mapy i wcześniejszych map kursu.",
+          "wordIds": [],
+          "exerciseIds": [],
+          "ruleIds": [],
+          "role": "training",
+          "targetCount": 8
+        },
+        {
+          "id": "world-36",
+          "title": "Finał wyprawy",
+          "intro": "Sprawdź, czy potrafisz opisać nowy rekord i porównać przyjaciół.",
+          "wordIds": [
+            "world-record",
+            "similar",
+            "tortoise",
+            "both"
+          ],
+          "exerciseIds": [
+            "world-36-1",
+            "world-36-2",
+            "world-36-3",
+            "world-36-4"
+          ],
+          "ruleIds": [
+            "comparative",
+            "superlative"
+          ]
+        }
+      ]
+    }
+  ]
+}

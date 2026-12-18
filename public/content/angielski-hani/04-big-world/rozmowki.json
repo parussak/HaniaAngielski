@@ -1,0 +1,236 @@
+[
+  {
+    "id": "movie-night",
+    "kind": "dialogue",
+    "title": "Co dziś oglądamy?",
+    "prompt": "Uzupełnij rozmowę. W każdej luce brakuje jednego słowa.",
+    "dialogue": [
+      {
+        "speaker": "Maja",
+        "text": "What's your ___ film?"
+      },
+      {
+        "speaker": "Albert",
+        "text": "My favourite film is Cats. What ___ you?"
+      },
+      {
+        "speaker": "Maja",
+        "text": "I prefer cartoons. What do you ___ of them?"
+      },
+      {
+        "speaker": "Albert",
+        "text": "In my ___, they are a bit silly."
+      },
+      {
+        "speaker": "Maja",
+        "text": "Look! This hedgehog is playing the piano!"
+      },
+      {
+        "speaker": "Albert",
+        "text": "You're ___! This one is funny. I like it a ___!"
+      }
+    ],
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 58.",
+    "gaps": [
+      {
+        "id": "gap-1",
+        "input": "bank",
+        "answers": [
+          "favourite"
+        ],
+        "options": [
+          "think",
+          "prefer",
+          "favourite"
+        ],
+        "explanation": "Pytasz o ulubiony film, czyli favourite film."
+      },
+      {
+        "id": "gap-2",
+        "input": "text",
+        "answers": [
+          "about"
+        ],
+        "options": [
+          "of",
+          "about",
+          "to"
+        ],
+        "explanation": "What about you? oddaje pytanie rozmówcy."
+      },
+      {
+        "id": "gap-3",
+        "input": "bank",
+        "answers": [
+          "think"
+        ],
+        "options": [
+          "prefer",
+          "like",
+          "think"
+        ],
+        "explanation": "What do you think of…? to pytanie o opinię."
+      },
+      {
+        "id": "gap-4",
+        "input": "bank",
+        "answers": [
+          "opinion"
+        ],
+        "options": [
+          "think",
+          "opinion",
+          "right"
+        ],
+        "explanation": "In my opinion znaczy moim zdaniem."
+      },
+      {
+        "id": "gap-5",
+        "input": "bank",
+        "answers": [
+          "right"
+        ],
+        "options": [
+          "think",
+          "agree",
+          "right"
+        ],
+        "explanation": "You’re right oznacza masz rację."
+      },
+      {
+        "id": "gap-6",
+        "input": "text",
+        "answers": [
+          "lot"
+        ],
+        "options": [
+          "much",
+          "lot",
+          "very"
+        ],
+        "explanation": "A lot po like it znaczy bardzo."
+      }
+    ]
+  },
+  {
+    "id": "island-trip",
+    "kind": "dialogue",
+    "title": "Dwie wyspy",
+    "prompt": "Uzupełnij rozmowę. W każdej luce brakuje jednego słowa.",
+    "dialogue": [
+      {
+        "speaker": "Maja",
+        "text": "What do you think ___ these two islands?"
+      },
+      {
+        "speaker": "Albert",
+        "text": "In ___ opinion, the small one is nicer."
+      },
+      {
+        "speaker": "Maja",
+        "text": "But the big one has a ___ pool than the small one. (big)"
+      },
+      {
+        "speaker": "Albert",
+        "text": "That’s ___. Do you like swimming?"
+      },
+      {
+        "speaker": "Maja",
+        "text": "Yes, I do. What ___ you?"
+      },
+      {
+        "speaker": "Albert",
+        "text": "I love it! Let’s ___ swimming together!"
+      }
+    ],
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 58 i 62.",
+    "gaps": [
+      {
+        "id": "gap-1",
+        "input": "bank",
+        "answers": [
+          "of"
+        ],
+        "options": [
+          "on",
+          "at",
+          "of"
+        ],
+        "explanation": "Think of w tym pytaniu oznacza sądzić o czymś."
+      },
+      {
+        "id": "gap-2",
+        "input": "text",
+        "answers": [
+          "my"
+        ],
+        "options": [
+          "me",
+          "my",
+          "I"
+        ],
+        "explanation": "Po in w tym zwrocie wstaw my."
+      },
+      {
+        "id": "gap-3",
+        "input": "bank",
+        "answers": [
+          "bigger"
+        ],
+        "options": [
+          "big",
+          "biggest",
+          "bigger"
+        ],
+        "explanation": "Than wskazuje na porównanie. W bigger podwajamy g."
+      },
+      {
+        "id": "gap-4",
+        "input": "bank",
+        "answers": [
+          "true"
+        ],
+        "options": [
+          "think",
+          "true",
+          "agree"
+        ],
+        "explanation": "That’s true oznacza to prawda."
+      },
+      {
+        "id": "gap-5",
+        "input": "bank",
+        "answers": [
+          "about"
+        ],
+        "options": [
+          "in",
+          "for",
+          "about"
+        ],
+        "explanation": "What about you? znaczy a ty?"
+      },
+      {
+        "id": "gap-6",
+        "input": "text",
+        "answers": [
+          "go"
+        ],
+        "options": [
+          "do",
+          "go",
+          "play"
+        ],
+        "explanation": "Mówimy go swimming, czyli iść popływać."
+      }
+    ]
+  }
+]

@@ -1,0 +1,154 @@
+[
+  {
+    "id": "boat-tower",
+    "title": "Rekord na wodzie",
+    "questionLanguage": "en",
+    "source": "Tekst własny na podstawie słownictwa z podręcznika, s. 59 i 61.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "sentences": [
+      {
+        "id": "s1",
+        "text": "Our island has a new swimming pool.",
+        "translation": "Na naszej wyspie jest nowy basen."
+      },
+      {
+        "id": "s2",
+        "text": "Today three cats are trying to break a world record there.",
+        "translation": "Dziś trzy koty próbują tam pobić rekord świata."
+      },
+      {
+        "id": "s3",
+        "text": "They are building the tallest tower of toy boats on the water.",
+        "translation": "Budują na wodzie najwyższą wieżę z łódek zabawek."
+      },
+      {
+        "id": "s4",
+        "text": "The old record is one metre.",
+        "translation": "Poprzedni rekord wynosi metr."
+      },
+      {
+        "id": "s5",
+        "text": "After a minute, their tower is ninety centimetres tall.",
+        "translation": "Po minucie ich wieża ma dziewięćdziesiąt centymetrów wysokości."
+      },
+      {
+        "id": "s6",
+        "text": "Maja puts a giant red boat on top.",
+        "translation": "Maja kładzie na szczycie ogromną czerwoną łódkę."
+      },
+      {
+        "id": "s7",
+        "text": "Now the tower is one metre and ten centimetres tall!",
+        "translation": "Teraz wieża ma metr i dziesięć centymetrów wysokości!"
+      },
+      {
+        "id": "s8",
+        "text": "The cats have a new world record and twelve very wet paws.",
+        "translation": "Koty mają nowy rekord świata i dwanaście bardzo mokrych łapek."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "after": "s2",
+        "type": "choice",
+        "prompt": "Where are the cats?",
+        "glossary": {
+          "Where": "gdzie"
+        },
+        "answers": [
+          "At a swimming pool"
+        ],
+        "options": [
+          "On a mountain",
+          "At a swimming pool",
+          "In a tree house"
+        ],
+        "explanation": "There odnosi się do basenu z pierwszego zdania."
+      },
+      {
+        "id": "q2",
+        "after": "s3",
+        "type": "choice",
+        "prompt": "What are the cats building?",
+        "glossary": {
+          "building": "budują"
+        },
+        "answers": [
+          "A tower of toy boats"
+        ],
+        "options": [
+          "A new pool",
+          "A big boat",
+          "A tower of toy boats"
+        ],
+        "explanation": "Koty układają zabawkowe łódki w wieżę."
+      },
+      {
+        "id": "q3",
+        "after": "s4",
+        "type": "choice",
+        "prompt": "What is the old record?",
+        "glossary": {
+          "old record": "poprzedni rekord"
+        },
+        "answers": [
+          "One metre"
+        ],
+        "options": [
+          "One metre",
+          "Two metres",
+          "One centimetre"
+        ],
+        "explanation": "W tekście pada one metre, czyli jeden metr."
+      },
+      {
+        "id": "q4",
+        "after": "s6",
+        "type": "choice",
+        "prompt": "Who puts the red boat on top?",
+        "glossary": {
+          "on top": "na szczycie"
+        },
+        "answers": [
+          "Maja"
+        ],
+        "options": [
+          "Felix",
+          "Maja",
+          "Albert"
+        ],
+        "explanation": "To Maja dokłada czerwoną łódkę."
+      },
+      {
+        "id": "q5",
+        "after": "s8",
+        "type": "choice",
+        "prompt": "How tall is the tower at the end?",
+        "glossary": {
+          "at the end": "na końcu"
+        },
+        "answers": [
+          "110 centimetres"
+        ],
+        "options": [
+          "90 centimetres",
+          "100 centimetres",
+          "110 centimetres"
+        ],
+        "explanation": "Metr to 100 cm. Po dodaniu 10 cm wieża ma 110 cm."
+      }
+    ],
+    "glossary": {
+      "break a world record": "pobić rekord świata",
+      "tower": "wieża",
+      "toy boats": "łódki zabawki",
+      "tallest": "najwyższa",
+      "on top": "na szczycie",
+      "wet paws": "mokre łapki",
+      "ninety": "dziewięćdziesiąt"
+    }
+  }
+]

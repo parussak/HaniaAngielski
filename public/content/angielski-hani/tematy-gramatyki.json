@@ -33,5 +33,25 @@
     "id": "also-too",
     "title": "Also i too",
     "summary": "Szyk słowa „też” w zdaniu."
+  },
+  {
+    "id": "comparative",
+    "title": "Stopień wyższy",
+    "summary": "Jak porównać dwie rzeczy?"
+  },
+  {
+    "id": "superlative",
+    "title": "Stopień najwyższy",
+    "summary": "Jak wskazać rekordzistę w grupie?"
+  },
+  {
+    "id": "adjective-spelling",
+    "title": "Pisownia przy stopniowaniu",
+    "summary": "Kiedy zmienić y albo podwoić literę?"
+  },
+  {
+    "id": "adjective-irregular",
+    "title": "Stopniowanie nieregularne",
+    "summary": "Jak powiedzieć „lepszy” i „najgorszy”?"
   }
 ]

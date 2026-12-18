@@ -1,0 +1,1896 @@
+{
+  "version": 2,
+  "entries": [
+    {
+      "id": "beach",
+      "group": "Lekcja 4.1",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "plaża"
+        },
+        "en": {
+          "text": "beach"
+        }
+      },
+      "illustration": {
+        "src": "illustrations/word-beach.svg",
+        "caption": "beach — plaża"
+      }
+    },
+    {
+      "id": "city",
+      "group": "Lekcja 4.1",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "miasto"
+        },
+        "en": {
+          "text": "city"
+        }
+      },
+      "illustration": {
+        "symbol": "🌆",
+        "caption": "city — miasto"
+      }
+    },
+    {
+      "id": "desert",
+      "group": "Lekcja 4.1",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "pustynia"
+        },
+        "en": {
+          "text": "desert"
+        }
+      },
+      "illustration": {
+        "symbol": "🏜",
+        "caption": "desert — pustynia"
+      }
+    },
+    {
+      "id": "forest",
+      "group": "Lekcja 4.1",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "las"
+        },
+        "en": {
+          "text": "forest"
+        }
+      },
+      "illustration": {
+        "symbol": "🌲",
+        "caption": "forest — las"
+      }
+    },
+    {
+      "id": "island",
+      "group": "Lekcja 4.1",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "wyspa"
+        },
+        "en": {
+          "text": "island"
+        }
+      },
+      "illustration": {
+        "symbol": "🏝",
+        "caption": "island — wyspa"
+      }
+    },
+    {
+      "id": "lake",
+      "group": "Lekcja 4.1",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "jezioro"
+        },
+        "en": {
+          "text": "lake"
+        }
+      },
+      "illustration": {
+        "symbol": "🏞",
+        "caption": "lake — jezioro"
+      }
+    },
+    {
+      "id": "mountain",
+      "group": "Lekcja 4.1",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "góra"
+        },
+        "en": {
+          "text": "mountain"
+        }
+      },
+      "illustration": {
+        "symbol": "⛰",
+        "caption": "mountain — góra"
+      }
+    },
+    {
+      "id": "river",
+      "group": "Lekcja 4.1",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "rzeka"
+        },
+        "en": {
+          "text": "river"
+        }
+      },
+      "illustration": {
+        "symbol": "🌊",
+        "caption": "river — rzeka"
+      }
+    },
+    {
+      "id": "sea",
+      "group": "Lekcja 4.1",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "morze"
+        },
+        "en": {
+          "text": "sea"
+        }
+      },
+      "illustration": {
+        "symbol": "🌊",
+        "caption": "sea — morze"
+      }
+    },
+    {
+      "id": "town",
+      "group": "Lekcja 4.1",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "miasteczko"
+        },
+        "en": {
+          "text": "town"
+        }
+      },
+      "illustration": {
+        "symbol": "🏘",
+        "caption": "town — miasteczko"
+      }
+    },
+    {
+      "id": "volcano",
+      "group": "Lekcja 4.1",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "wulkan"
+        },
+        "en": {
+          "text": "volcano"
+        }
+      },
+      "illustration": {
+        "symbol": "🌋",
+        "caption": "volcano — wulkan"
+      }
+    },
+    {
+      "id": "waterfall",
+      "group": "Lekcja 4.1",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "wodospad"
+        },
+        "en": {
+          "text": "waterfall"
+        }
+      },
+      "illustration": {
+        "symbol": "💦",
+        "caption": "waterfall — wodospad"
+      }
+    },
+    {
+      "id": "between",
+      "group": "Lekcja 4.1",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "pomiędzy"
+        },
+        "en": {
+          "text": "between"
+        }
+      },
+      "illustration": {
+        "src": "illustrations/tech-between.png",
+        "caption": "between — pomiędzy"
+      }
+    },
+    {
+      "id": "go-on-holiday",
+      "group": "Lekcja 4.1",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "jechać na wakacje"
+        },
+        "en": {
+          "text": "go on holiday"
+        }
+      },
+      "illustration": {
+        "symbol": "🧳",
+        "caption": "go on holiday — jechać na wakacje"
+      }
+    },
+    {
+      "id": "go-skiing",
+      "group": "Lekcja 4.1",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "jeździć na nartach"
+        },
+        "en": {
+          "text": "go skiing"
+        }
+      },
+      "illustration": {
+        "symbol": "⛷",
+        "caption": "go skiing — jeździć na nartach"
+      }
+    },
+    {
+      "id": "go-swimming",
+      "group": "Lekcja 4.1",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "iść popływać"
+        },
+        "en": {
+          "text": "go swimming"
+        }
+      },
+      "illustration": {
+        "src": "illustrations/word-go-for-a-swim.svg",
+        "caption": "go swimming — iść popływać"
+      }
+    },
+    {
+      "id": "kayak",
+      "group": "Lekcja 4.1",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "pływać kajakiem"
+        },
+        "en": {
+          "text": "kayak"
+        }
+      },
+      "illustration": {
+        "symbol": "🛶",
+        "caption": "kayak — pływać kajakiem"
+      }
+    },
+    {
+      "id": "surf",
+      "group": "Lekcja 4.1",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "surfować"
+        },
+        "en": {
+          "text": "surf"
+        }
+      },
+      "illustration": {
+        "symbol": "🏄",
+        "caption": "surf — surfować"
+      }
+    },
+    {
+      "id": "boring",
+      "group": "Lekcja 4.2",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "nudny"
+        },
+        "en": {
+          "text": "boring"
+        }
+      },
+      "illustration": {
+        "symbol": "🥱",
+        "caption": "boring — nudny"
+      }
+    },
+    {
+      "id": "cheap",
+      "group": "Lekcja 4.2",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "tani"
+        },
+        "en": {
+          "text": "cheap"
+        }
+      },
+      "illustration": {
+        "symbol": "🪙",
+        "caption": "cheap — tani"
+      }
+    },
+    {
+      "id": "dangerous",
+      "group": "Lekcja 4.2",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "niebezpieczny"
+        },
+        "en": {
+          "text": "dangerous"
+        }
+      },
+      "illustration": {
+        "symbol": "⚠",
+        "caption": "dangerous — niebezpieczny"
+      }
+    },
+    {
+      "id": "difficult",
+      "group": "Lekcja 4.2",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "trudny"
+        },
+        "en": {
+          "text": "difficult"
+        }
+      },
+      "illustration": {
+        "symbol": "🧩",
+        "caption": "difficult — trudny"
+      }
+    },
+    {
+      "id": "easy",
+      "group": "Lekcja 4.2",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "łatwy"
+        },
+        "en": {
+          "text": "easy"
+        }
+      },
+      "illustration": {
+        "symbol": "✅",
+        "caption": "easy — łatwy"
+      }
+    },
+    {
+      "id": "exciting",
+      "group": "Lekcja 4.2",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "ekscytujący"
+        },
+        "en": {
+          "text": "exciting"
+        }
+      },
+      "illustration": {
+        "symbol": "🤩",
+        "caption": "exciting — ekscytujący"
+      }
+    },
+    {
+      "id": "expensive",
+      "group": "Lekcja 4.2",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "drogi"
+        },
+        "en": {
+          "text": "expensive"
+        }
+      },
+      "illustration": {
+        "symbol": "💎",
+        "caption": "expensive — drogi"
+      }
+    },
+    {
+      "id": "high",
+      "group": "Lekcja 4.2",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "wysoki"
+        },
+        "en": {
+          "text": "high"
+        }
+      },
+      "illustration": {
+        "symbol": "⬆",
+        "caption": "high — wysoki"
+      }
+    },
+    {
+      "id": "low",
+      "group": "Lekcja 4.2",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "niski"
+        },
+        "en": {
+          "text": "low"
+        }
+      },
+      "illustration": {
+        "symbol": "⬇",
+        "caption": "low — niski"
+      }
+    },
+    {
+      "id": "safe",
+      "group": "Lekcja 4.2",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "bezpieczny"
+        },
+        "en": {
+          "text": "safe"
+        }
+      },
+      "illustration": {
+        "symbol": "🛡",
+        "caption": "safe — bezpieczny"
+      }
+    },
+    {
+      "id": "hold-on",
+      "group": "Lekcja 4.2",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "Poczekaj!"
+        },
+        "en": {
+          "text": "Hold on!"
+        }
+      },
+      "illustration": {
+        "symbol": "✋",
+        "caption": "Hold on! — Poczekaj!"
+      }
+    },
+    {
+      "id": "no-way",
+      "group": "Lekcja 4.2",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "Wykluczone!"
+        },
+        "en": {
+          "text": "No way!"
+        }
+      },
+      "illustration": {
+        "symbol": "🙅",
+        "caption": "No way! — Wykluczone!"
+      }
+    },
+    {
+      "id": "well-done",
+      "group": "Lekcja 4.2",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "Dobra robota!"
+        },
+        "en": {
+          "text": "Well done!"
+        }
+      },
+      "illustration": {
+        "symbol": "👏",
+        "caption": "Well done! — Dobra robota!"
+      }
+    },
+    {
+      "id": "activity-centre",
+      "group": "Lekcja 4.2",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "centrum wypoczynkowe"
+        },
+        "en": {
+          "text": "activity centre"
+        }
+      },
+      "answers": {
+        "en": [
+          "activity centre",
+          "activity center"
+        ]
+      },
+      "illustration": {
+        "symbol": "🏕",
+        "caption": "activity centre — centrum wypoczynkowe"
+      }
+    },
+    {
+      "id": "agree",
+      "group": "Lekcja 4.2",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "zgadzać się"
+        },
+        "en": {
+          "text": "agree"
+        }
+      },
+      "illustration": {
+        "symbol": "🤝",
+        "caption": "agree — zgadzać się"
+      }
+    },
+    {
+      "id": "arm",
+      "group": "Lekcja 4.2",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "ramię"
+        },
+        "en": {
+          "text": "arm"
+        }
+      },
+      "illustration": {
+        "symbol": "💪",
+        "caption": "arm — ramię"
+      }
+    },
+    {
+      "id": "bad",
+      "group": "Lekcja 4.2",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "zły"
+        },
+        "en": {
+          "text": "bad"
+        }
+      },
+      "illustration": {
+        "symbol": "👎",
+        "caption": "bad — zły"
+      }
+    },
+    {
+      "id": "better",
+      "group": "Lekcja 4.2",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "lepiej, lepszy"
+        },
+        "en": {
+          "text": "better"
+        }
+      },
+      "illustration": {
+        "symbol": "👍",
+        "caption": "better — lepiej, lepszy"
+      }
+    },
+    {
+      "id": "climb",
+      "group": "Lekcja 4.2",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "wspinać się"
+        },
+        "en": {
+          "text": "climb"
+        }
+      },
+      "illustration": {
+        "symbol": "🧗",
+        "caption": "climb — wspinać się"
+      }
+    },
+    {
+      "id": "climbing-wall",
+      "group": "Lekcja 4.2",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "ścianka wspinaczkowa"
+        },
+        "en": {
+          "text": "climbing wall"
+        }
+      },
+      "illustration": {
+        "symbol": "🧗",
+        "caption": "climbing wall — ścianka wspinaczkowa"
+      }
+    },
+    {
+      "id": "cycle",
+      "group": "Lekcja 4.2",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "jeździć na rowerze"
+        },
+        "en": {
+          "text": "cycle"
+        }
+      },
+      "illustration": {
+        "symbol": "🚲",
+        "caption": "cycle — jeździć na rowerze"
+      }
+    },
+    {
+      "id": "down",
+      "group": "Lekcja 4.2",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "w dół"
+        },
+        "en": {
+          "text": "down"
+        }
+      },
+      "illustration": {
+        "symbol": "⬇",
+        "caption": "down — w dół"
+      }
+    },
+    {
+      "id": "go-cycling",
+      "group": "Lekcja 4.2",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "pojeździć na rowerze"
+        },
+        "en": {
+          "text": "go cycling"
+        }
+      },
+      "illustration": {
+        "symbol": "🚴",
+        "caption": "go cycling — pojeździć na rowerze"
+      }
+    },
+    {
+      "id": "go-kayaking",
+      "group": "Lekcja 4.2",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "popływać kajakiem"
+        },
+        "en": {
+          "text": "go kayaking"
+        }
+      },
+      "illustration": {
+        "symbol": "🛶",
+        "caption": "go kayaking — popływać kajakiem"
+      }
+    },
+    {
+      "id": "good-fun",
+      "group": "Lekcja 4.2",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "dobra zabawa"
+        },
+        "en": {
+          "text": "good fun"
+        }
+      },
+      "illustration": {
+        "symbol": "😃",
+        "caption": "good fun — dobra zabawa"
+      }
+    },
+    {
+      "id": "hair",
+      "group": "Lekcja 4.2",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "włosy"
+        },
+        "en": {
+          "text": "hair"
+        }
+      },
+      "illustration": {
+        "symbol": "💇",
+        "caption": "hair — włosy"
+      }
+    },
+    {
+      "id": "hand",
+      "group": "Lekcja 4.2",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "ręka"
+        },
+        "en": {
+          "text": "hand"
+        }
+      },
+      "illustration": {
+        "symbol": "✋",
+        "caption": "hand — ręka"
+      }
+    },
+    {
+      "id": "hot",
+      "group": "Lekcja 4.2",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "gorący"
+        },
+        "en": {
+          "text": "hot"
+        }
+      },
+      "illustration": {
+        "symbol": "🔥",
+        "caption": "hot — gorący"
+      }
+    },
+    {
+      "id": "japanese",
+      "group": "Lekcja 4.2",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "japoński"
+        },
+        "en": {
+          "text": "Japanese"
+        }
+      },
+      "illustration": {
+        "symbol": "🇯🇵",
+        "caption": "Japanese — japoński"
+      }
+    },
+    {
+      "id": "left",
+      "group": "Lekcja 4.2",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "lewy"
+        },
+        "en": {
+          "text": "left"
+        }
+      },
+      "illustration": {
+        "symbol": "⬅",
+        "caption": "left — lewy"
+      }
+    },
+    {
+      "id": "leg",
+      "group": "Lekcja 4.2",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "noga"
+        },
+        "en": {
+          "text": "leg"
+        }
+      },
+      "illustration": {
+        "symbol": "🦵",
+        "caption": "leg — noga"
+      }
+    },
+    {
+      "id": "long",
+      "group": "Lekcja 4.2",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "długi"
+        },
+        "en": {
+          "text": "long"
+        }
+      },
+      "illustration": {
+        "symbol": "📏",
+        "caption": "long — długi"
+      }
+    },
+    {
+      "id": "next",
+      "group": "Lekcja 4.2",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "następny"
+        },
+        "en": {
+          "text": "next"
+        }
+      },
+      "illustration": {
+        "symbol": "➡",
+        "caption": "next — następny"
+      }
+    },
+    {
+      "id": "slow",
+      "group": "Lekcja 4.2",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "wolny, powolny"
+        },
+        "en": {
+          "text": "slow"
+        }
+      },
+      "illustration": {
+        "symbol": "🐌",
+        "caption": "slow — wolny, powolny"
+      }
+    },
+    {
+      "id": "ticket",
+      "group": "Lekcja 4.2",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "bilet"
+        },
+        "en": {
+          "text": "ticket"
+        }
+      },
+      "illustration": {
+        "symbol": "🎟",
+        "caption": "ticket — bilet"
+      }
+    },
+    {
+      "id": "worse",
+      "group": "Lekcja 4.2",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "gorszy"
+        },
+        "en": {
+          "text": "worse"
+        }
+      },
+      "illustration": {
+        "symbol": "👎",
+        "caption": "worse — gorszy"
+      }
+    },
+    {
+      "id": "beautiful",
+      "group": "Lekcja 4.3",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "piękny"
+        },
+        "en": {
+          "text": "beautiful"
+        }
+      },
+      "illustration": {
+        "symbol": "🌸",
+        "caption": "beautiful — piękny"
+      }
+    },
+    {
+      "id": "fast",
+      "group": "Lekcja 4.3",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "szybki"
+        },
+        "en": {
+          "text": "fast"
+        }
+      },
+      "illustration": {
+        "symbol": "⚡",
+        "caption": "fast — szybki"
+      }
+    },
+    {
+      "id": "friendly",
+      "group": "Lekcja 4.3",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "przyjazny"
+        },
+        "en": {
+          "text": "friendly"
+        }
+      },
+      "illustration": {
+        "symbol": "😊",
+        "caption": "friendly — przyjazny"
+      }
+    },
+    {
+      "id": "funny",
+      "group": "Lekcja 4.3",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "śmieszny"
+        },
+        "en": {
+          "text": "funny"
+        }
+      },
+      "illustration": {
+        "symbol": "😂",
+        "caption": "funny — śmieszny"
+      }
+    },
+    {
+      "id": "intelligent",
+      "group": "Lekcja 4.3",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "inteligentny"
+        },
+        "en": {
+          "text": "intelligent"
+        }
+      },
+      "illustration": {
+        "symbol": "🧠",
+        "caption": "intelligent — inteligentny"
+      }
+    },
+    {
+      "id": "kind",
+      "group": "Lekcja 4.3",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "miły, uprzejmy"
+        },
+        "en": {
+          "text": "kind"
+        }
+      },
+      "illustration": {
+        "symbol": "🫶",
+        "caption": "kind — miły, uprzejmy"
+      }
+    },
+    {
+      "id": "strong",
+      "group": "Lekcja 4.3",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "silny"
+        },
+        "en": {
+          "text": "strong"
+        }
+      },
+      "illustration": {
+        "symbol": "💪",
+        "caption": "strong — silny"
+      }
+    },
+    {
+      "id": "african",
+      "group": "Lekcja 4.3",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "afrykański"
+        },
+        "en": {
+          "text": "African"
+        }
+      },
+      "illustration": {
+        "symbol": "🌍",
+        "caption": "African — afrykański"
+      }
+    },
+    {
+      "id": "best",
+      "group": "Lekcja 4.3",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "najlepszy"
+        },
+        "en": {
+          "text": "best"
+        }
+      },
+      "illustration": {
+        "symbol": "🥇",
+        "caption": "best — najlepszy"
+      }
+    },
+    {
+      "id": "cute",
+      "group": "Lekcja 4.3",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "uroczy"
+        },
+        "en": {
+          "text": "cute"
+        }
+      },
+      "illustration": {
+        "symbol": "🥰",
+        "caption": "cute — uroczy"
+      }
+    },
+    {
+      "id": "in-the-wild",
+      "group": "Lekcja 4.3",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "w naturalnym środowisku"
+        },
+        "en": {
+          "text": "in the wild"
+        }
+      },
+      "illustration": {
+        "symbol": "🌿",
+        "caption": "in the wild — w naturalnym środowisku"
+      }
+    },
+    {
+      "id": "penguin",
+      "group": "Lekcja 4.3",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "pingwin"
+        },
+        "en": {
+          "text": "penguin"
+        }
+      },
+      "illustration": {
+        "symbol": "🐧",
+        "caption": "penguin — pingwin"
+      }
+    },
+    {
+      "id": "python",
+      "group": "Lekcja 4.3",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "pyton"
+        },
+        "en": {
+          "text": "python"
+        }
+      },
+      "illustration": {
+        "symbol": "🐍",
+        "caption": "python — pyton"
+      }
+    },
+    {
+      "id": "warm",
+      "group": "Lekcja 4.3",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "ciepły"
+        },
+        "en": {
+          "text": "warm"
+        }
+      },
+      "illustration": {
+        "symbol": "☀",
+        "caption": "warm — ciepły"
+      }
+    },
+    {
+      "id": "worst",
+      "group": "Lekcja 4.3",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "najgorszy"
+        },
+        "en": {
+          "text": "worst"
+        }
+      },
+      "illustration": {
+        "symbol": "👎",
+        "caption": "worst — najgorszy"
+      }
+    },
+    {
+      "id": "zoo-keeper",
+      "group": "Lekcja 4.3",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "opiekun zwierząt w zoo"
+        },
+        "en": {
+          "text": "zoo-keeper"
+        }
+      },
+      "answers": {
+        "en": [
+          "zoo-keeper",
+          "zookeeper"
+        ]
+      },
+      "illustration": {
+        "symbol": "🧑‍🌾",
+        "caption": "zoo-keeper — opiekun zwierząt w zoo"
+      }
+    },
+    {
+      "id": "in-my-opinion-they-are-a-bit-silly",
+      "group": "Lekcja 4.4",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "Moim zdaniem są trochę głupie."
+        },
+        "en": {
+          "text": "In my opinion, they are a bit silly."
+        }
+      },
+      "illustration": {
+        "symbol": "💬",
+        "caption": "In my opinion, they are a bit silly. — Moim zdaniem są trochę głupie."
+      }
+    },
+    {
+      "id": "i-think-this-film-is-more-exciting",
+      "group": "Lekcja 4.4",
+      "source": "Adaptacja. Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "Uważam, że ten film jest bardziej emocjonujący."
+        },
+        "en": {
+          "text": "I think this film is more exciting."
+        }
+      },
+      "illustration": {
+        "symbol": "🎬",
+        "caption": "I think this film is more exciting. — Uważam, że ten film jest bardziej emocjonujący."
+      }
+    },
+    {
+      "id": "my-favourite-film-is-cats",
+      "group": "Lekcja 4.4",
+      "source": "Adaptacja. Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "Mój ulubiony film to Cats."
+        },
+        "en": {
+          "text": "My favourite film is Cats."
+        }
+      },
+      "answers": {
+        "en": [
+          "My favourite film is Cats.",
+          "My favorite film is Cats."
+        ]
+      },
+      "illustration": {
+        "symbol": "🎥",
+        "caption": "My favourite film is Cats. — Mój ulubiony film to Cats."
+      }
+    },
+    {
+      "id": "what-about-you",
+      "group": "Lekcja 4.4",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "A co ty o tym myślisz?"
+        },
+        "en": {
+          "text": "What about you?"
+        }
+      },
+      "illustration": {
+        "symbol": "💬",
+        "caption": "What about you? — A co ty o tym myślisz?"
+      }
+    },
+    {
+      "id": "what-do-you-think-of-cartoons",
+      "group": "Lekcja 4.4",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "Co myślisz o kreskówkach?"
+        },
+        "en": {
+          "text": "What do you think of cartoons?"
+        }
+      },
+      "illustration": {
+        "symbol": "🤔",
+        "caption": "What do you think of cartoons? — Co myślisz o kreskówkach?"
+      }
+    },
+    {
+      "id": "whats-your-favourite-film",
+      "group": "Lekcja 4.4",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "Jaki jest twój ulubiony film?"
+        },
+        "en": {
+          "text": "What's your favourite film?"
+        }
+      },
+      "answers": {
+        "en": [
+          "What's your favourite film?",
+          "What is your favourite film?",
+          "What's your favorite film?"
+        ]
+      },
+      "illustration": {
+        "symbol": "🎞",
+        "caption": "What's your favourite film? — Jaki jest twój ulubiony film?"
+      }
+    },
+    {
+      "id": "youre-right-theyre-silly",
+      "group": "Lekcja 4.4",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "Masz rację. Są głupie."
+        },
+        "en": {
+          "text": "You're right. They're silly."
+        }
+      },
+      "answers": {
+        "en": [
+          "You're right. They're silly.",
+          "You are right. They are silly."
+        ]
+      },
+      "illustration": {
+        "symbol": "👍",
+        "caption": "You're right. They're silly. — Masz rację. Są głupie."
+      }
+    },
+    {
+      "id": "action-film",
+      "group": "Lekcja 4.4",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "film akcji"
+        },
+        "en": {
+          "text": "action film"
+        }
+      },
+      "illustration": {
+        "symbol": "💥",
+        "caption": "action film — film akcji"
+      }
+    },
+    {
+      "id": "cartoon",
+      "group": "Lekcja 4.4",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "kreskówka"
+        },
+        "en": {
+          "text": "cartoon"
+        }
+      },
+      "illustration": {
+        "symbol": "📺",
+        "caption": "cartoon — kreskówka"
+      }
+    },
+    {
+      "id": "especially",
+      "group": "Lekcja 4.4",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "szczególnie"
+        },
+        "en": {
+          "text": "especially"
+        }
+      },
+      "illustration": {
+        "symbol": "⭐",
+        "caption": "especially — szczególnie"
+      }
+    },
+    {
+      "id": "hedgehog",
+      "group": "Lekcja 4.4",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "jeż"
+        },
+        "en": {
+          "text": "hedgehog"
+        }
+      },
+      "illustration": {
+        "symbol": "🦔",
+        "caption": "hedgehog — jeż"
+      }
+    },
+    {
+      "id": "i-like-it-a-lot",
+      "group": "Lekcja 4.4",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "Bardzo mi się to podoba!"
+        },
+        "en": {
+          "text": "I like it a lot!"
+        }
+      },
+      "illustration": {
+        "symbol": "😍",
+        "caption": "I like it a lot! — Bardzo mi się to podoba!"
+      }
+    },
+    {
+      "id": "i-think-so",
+      "group": "Lekcja 4.4",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "Tak mi się wydaje."
+        },
+        "en": {
+          "text": "I think so."
+        }
+      },
+      "illustration": {
+        "symbol": "🤔",
+        "caption": "I think so. — Tak mi się wydaje."
+      }
+    },
+    {
+      "id": "pet-rabbit",
+      "group": "Lekcja 4.4",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "królik domowy"
+        },
+        "en": {
+          "text": "pet rabbit"
+        }
+      },
+      "illustration": {
+        "symbol": "🐇",
+        "caption": "pet rabbit — królik domowy"
+      }
+    },
+    {
+      "id": "prefer",
+      "group": "Lekcja 4.4",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "woleć"
+        },
+        "en": {
+          "text": "prefer"
+        }
+      },
+      "illustration": {
+        "symbol": "❤",
+        "caption": "prefer — woleć"
+      }
+    },
+    {
+      "id": "remote",
+      "group": "Lekcja 4.4",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "pilot do telewizora"
+        },
+        "en": {
+          "text": "remote"
+        }
+      },
+      "answers": {
+        "en": [
+          "remote",
+          "remote control"
+        ]
+      },
+      "illustration": {
+        "symbol": "📺",
+        "caption": "remote — pilot do telewizora"
+      }
+    },
+    {
+      "id": "so-what",
+      "group": "Lekcja 4.4",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "No i co z tego?"
+        },
+        "en": {
+          "text": "So what?"
+        }
+      },
+      "illustration": {
+        "symbol": "🤷",
+        "caption": "So what? — No i co z tego?"
+      }
+    },
+    {
+      "id": "thats-true",
+      "group": "Lekcja 4.4",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "To prawda."
+        },
+        "en": {
+          "text": "That's true."
+        }
+      },
+      "answers": {
+        "en": [
+          "That's true.",
+          "That is true."
+        ]
+      },
+      "illustration": {
+        "symbol": "✅",
+        "caption": "That's true. — To prawda."
+      }
+    },
+    {
+      "id": "building",
+      "group": "Lekcja 4.5",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "budynek"
+        },
+        "en": {
+          "text": "building"
+        }
+      },
+      "illustration": {
+        "symbol": "🏢",
+        "caption": "building — budynek"
+      }
+    },
+    {
+      "id": "centimetre",
+      "group": "Lekcja 4.5",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "centymetr"
+        },
+        "en": {
+          "text": "centimetre"
+        }
+      },
+      "answers": {
+        "en": [
+          "centimetre",
+          "centimeter"
+        ]
+      },
+      "illustration": {
+        "symbol": "📏",
+        "caption": "centimetre — centymetr"
+      }
+    },
+    {
+      "id": "giant",
+      "group": "Lekcja 4.5",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "wielki, gigantyczny"
+        },
+        "en": {
+          "text": "giant"
+        }
+      },
+      "illustration": {
+        "symbol": "🐘",
+        "caption": "giant — wielki, gigantyczny"
+      }
+    },
+    {
+      "id": "humans",
+      "group": "Lekcja 4.5",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "ludzie"
+        },
+        "en": {
+          "text": "humans"
+        }
+      },
+      "illustration": {
+        "symbol": "👥",
+        "caption": "humans — ludzie"
+      }
+    },
+    {
+      "id": "kill",
+      "group": "Lekcja 4.5",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "zabić"
+        },
+        "en": {
+          "text": "kill"
+        }
+      },
+      "illustration": {
+        "symbol": "⚠",
+        "caption": "kill — zabić"
+      }
+    },
+    {
+      "id": "metre",
+      "group": "Lekcja 4.5",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "metr"
+        },
+        "en": {
+          "text": "metre"
+        }
+      },
+      "answers": {
+        "en": [
+          "metre",
+          "meter"
+        ]
+      },
+      "illustration": {
+        "symbol": "📏",
+        "caption": "metre — metr"
+      }
+    },
+    {
+      "id": "minute",
+      "group": "Lekcja 4.5",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "minuta"
+        },
+        "en": {
+          "text": "minute"
+        }
+      },
+      "illustration": {
+        "symbol": "⏱",
+        "caption": "minute — minuta"
+      }
+    },
+    {
+      "id": "old",
+      "group": "Lekcja 4.5",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "stary"
+        },
+        "en": {
+          "text": "old"
+        }
+      },
+      "illustration": {
+        "symbol": "👴",
+        "caption": "old — stary"
+      }
+    },
+    {
+      "id": "parachute",
+      "group": "Lekcja 4.5",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "spadochron"
+        },
+        "en": {
+          "text": "parachute"
+        }
+      },
+      "illustration": {
+        "symbol": "🪂",
+        "caption": "parachute — spadochron"
+      }
+    },
+    {
+      "id": "pyramid",
+      "group": "Lekcja 4.5",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "piramida"
+        },
+        "en": {
+          "text": "pyramid"
+        }
+      },
+      "illustration": {
+        "symbol": "🔺",
+        "caption": "pyramid — piramida"
+      }
+    },
+    {
+      "id": "second",
+      "group": "Lekcja 4.5",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "sekunda"
+        },
+        "en": {
+          "text": "second"
+        }
+      },
+      "illustration": {
+        "symbol": "⏱",
+        "caption": "second — sekunda"
+      }
+    },
+    {
+      "id": "snake",
+      "group": "Lekcja 4.5",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "wąż"
+        },
+        "en": {
+          "text": "snake"
+        }
+      },
+      "illustration": {
+        "symbol": "🐍",
+        "caption": "snake — wąż"
+      }
+    },
+    {
+      "id": "swimming-pool",
+      "group": "Lekcja 4.5",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "basen"
+        },
+        "en": {
+          "text": "swimming pool"
+        }
+      },
+      "illustration": {
+        "symbol": "🏊",
+        "caption": "swimming pool — basen"
+      }
+    },
+    {
+      "id": "tortoise",
+      "group": "Lekcja 4.5",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "żółw lądowy"
+        },
+        "en": {
+          "text": "tortoise"
+        }
+      },
+      "illustration": {
+        "symbol": "🐢",
+        "caption": "tortoise — żółw lądowy"
+      }
+    },
+    {
+      "id": "tree-house",
+      "group": "Lekcja 4.5",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "domek na drzewie"
+        },
+        "en": {
+          "text": "tree house"
+        }
+      },
+      "illustration": {
+        "symbol": "🌳",
+        "caption": "tree house — domek na drzewie"
+      }
+    },
+    {
+      "id": "world-record",
+      "group": "Lekcja 4.5",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "rekord świata"
+        },
+        "en": {
+          "text": "world record"
+        }
+      },
+      "illustration": {
+        "symbol": "🏆",
+        "caption": "world record — rekord świata"
+      }
+    },
+    {
+      "id": "young",
+      "group": "Lekcja 4.5",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "młody"
+        },
+        "en": {
+          "text": "young"
+        }
+      },
+      "illustration": {
+        "symbol": "👶",
+        "caption": "young — młody"
+      }
+    },
+    {
+      "id": "both",
+      "group": "Lekcja 4.6",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "obaj, obie, oboje"
+        },
+        "en": {
+          "text": "both"
+        }
+      },
+      "illustration": {
+        "symbol": "👥",
+        "caption": "both — obaj, obie, oboje"
+      }
+    },
+    {
+      "id": "similar",
+      "group": "Lekcja 4.6",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "podobny"
+        },
+        "en": {
+          "text": "similar"
+        }
+      },
+      "illustration": {
+        "symbol": "🟰",
+        "caption": "similar — podobny"
+      }
+    },
+    {
+      "id": "snow",
+      "group": "Lekcja 4.6",
+      "source": "Podręcznik, s. 61, Wordlist.",
+      "variants": {
+        "pl": {
+          "text": "śnieg"
+        },
+        "en": {
+          "text": "snow"
+        }
+      },
+      "illustration": {
+        "symbol": "❄",
+        "caption": "snow — śnieg"
+      }
+    }
+  ]
+}

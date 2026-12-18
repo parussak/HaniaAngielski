@@ -1,0 +1,1295 @@
+[
+  {
+    "id": "world-1-1",
+    "kind": "grammar",
+    "prompt": "The Nile is a ___.",
+    "answers": [
+      "river"
+    ],
+    "options": [
+      "sea",
+      "lake",
+      "river"
+    ],
+    "explanation": "Nil płynie przez Afrykę. To rzeka, czyli river.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 52–53. Ćwiczenia, s. 32."
+  },
+  {
+    "id": "world-1-2",
+    "kind": "grammar",
+    "prompt": "Water falls from a high rock here. It is a ___.",
+    "answers": [
+      "waterfall"
+    ],
+    "options": [
+      "town",
+      "waterfall",
+      "forest"
+    ],
+    "explanation": "Water to woda, a falls znaczy spada. Razem podpowiadają słowo waterfall.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 52–53. Ćwiczenia, s. 32."
+  },
+  {
+    "id": "world-2-1",
+    "kind": "grammar",
+    "prompt": "Mount Everest is a ___.",
+    "answers": [
+      "mountain"
+    ],
+    "options": [
+      "forest",
+      "mountain",
+      "city"
+    ],
+    "explanation": "Mount to wskazówka, że chodzi o górę.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 52–53. Ćwiczenia, s. 32."
+  },
+  {
+    "id": "world-2-2",
+    "kind": "grammar",
+    "prompt": "Hot lava comes out of a ___.",
+    "answers": [
+      "volcano"
+    ],
+    "options": [
+      "volcano",
+      "lake",
+      "town"
+    ],
+    "explanation": "Gorąca lawa wydobywa się z wulkanu.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 52–53. Ćwiczenia, s. 32."
+  },
+  {
+    "id": "world-4-1",
+    "kind": "grammar",
+    "prompt": "I take my skis and go ___ in the mountains.",
+    "answers": [
+      "skiing"
+    ],
+    "options": [
+      "swimming",
+      "cycling",
+      "skiing"
+    ],
+    "explanation": "Skis to narty. Go skiing oznacza jazdę na nartach.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 52–53. Ćwiczenia, s. 32."
+  },
+  {
+    "id": "world-4-2",
+    "kind": "grammar",
+    "prompt": "Jezioro leży pomiędzy górami. The lake is ___ two mountains.",
+    "answers": [
+      "between"
+    ],
+    "options": [
+      "under",
+      "between",
+      "on"
+    ],
+    "explanation": "Jezioro leży pomiędzy dwiema górami. Użyj between.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 52–53. Ćwiczenia, s. 32."
+  },
+  {
+    "id": "world-5-1",
+    "kind": "grammar",
+    "prompt": "There is water all around this land. It is an ___.",
+    "answers": [
+      "island"
+    ],
+    "options": [
+      "animal",
+      "island",
+      "ocean"
+    ],
+    "explanation": "Ląd otoczony wodą to wyspa.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 52–53. Ćwiczenia, s. 32."
+  },
+  {
+    "id": "world-5-2",
+    "kind": "grammar",
+    "prompt": "There are lots of trees in this ___.",
+    "answers": [
+      "forest"
+    ],
+    "options": [
+      "forest",
+      "sea",
+      "waterfall"
+    ],
+    "explanation": "Trees to drzewa. W lesie jest ich wiele.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 52–53. Ćwiczenia, s. 32."
+  },
+  {
+    "id": "world-5-3",
+    "kind": "grammar",
+    "prompt": "We are making a sandcastle on the ___.",
+    "answers": [
+      "beach"
+    ],
+    "options": [
+      "river",
+      "sea",
+      "beach"
+    ],
+    "explanation": "Zamek z piasku budujemy na plaży.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 52–53. Ćwiczenia, s. 32."
+  },
+  {
+    "id": "world-5-4",
+    "kind": "grammar",
+    "prompt": "The Sahara is a ___.",
+    "answers": [
+      "desert"
+    ],
+    "options": [
+      "river",
+      "desert",
+      "lake"
+    ],
+    "explanation": "Sahara to pustynia, czyli desert.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 52–53. Ćwiczenia, s. 32."
+  },
+  {
+    "id": "world-5-5",
+    "kind": "grammar",
+    "prompt": "We ride the waves on a board. We ___.",
+    "answers": [
+      "surf"
+    ],
+    "options": [
+      "surf",
+      "ski",
+      "climb"
+    ],
+    "explanation": "Deska i fale to wskazówki do surfowania.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 52–53. Ćwiczenia, s. 32."
+  },
+  {
+    "id": "world-6-1",
+    "kind": "grammar",
+    "prompt": "This ticket costs £2. That one costs £10. This one is ___ (cheap).",
+    "answers": [
+      "cheaper"
+    ],
+    "options": [
+      "cheaper",
+      "cheapest",
+      "cheaply"
+    ],
+    "explanation": "Dwa bilety porównujesz za pomocą cheaper, czyli tańszy.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 54–55. Ćwiczenia, s. 33.",
+    "ruleId": "comparative"
+  },
+  {
+    "id": "world-6-2",
+    "kind": "grammar",
+    "prompt": "Wybierz przeciwieństwo low. The wall is ___.",
+    "answers": [
+      "high"
+    ],
+    "options": [
+      "cheap",
+      "easy",
+      "high"
+    ],
+    "explanation": "Low znaczy niski, a high to wysoki.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 54–55. Ćwiczenia, s. 33."
+  },
+  {
+    "id": "world-8-1",
+    "kind": "grammar",
+    "prompt": "Wybierz właściwą formę (high).\n\nThis wall is ___ than that one.",
+    "answers": [
+      "higher"
+    ],
+    "options": [
+      "highest",
+      "higher",
+      "high"
+    ],
+    "explanation": "Porównujesz dwie rzeczy. Do krótkiego przymiotnika dodaj -er. high → higher.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 54–55. Ćwiczenia, s. 33.",
+    "ruleId": "comparative"
+  },
+  {
+    "id": "world-8-2",
+    "kind": "grammar",
+    "prompt": "This route is safer ___ that one.",
+    "answers": [
+      "than"
+    ],
+    "options": [
+      "than",
+      "that",
+      "then"
+    ],
+    "explanation": "Than oznacza „niż”. Then oznacza „potem”.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 54–55. Ćwiczenia, s. 33.",
+    "ruleId": "comparative"
+  },
+  {
+    "id": "world-9-1",
+    "kind": "grammar",
+    "prompt": "Wybierz właściwą formę (exciting).\n\nKayaking is ___ than cycling.",
+    "answers": [
+      "more exciting"
+    ],
+    "options": [
+      "more exciting",
+      "exciting",
+      "most exciting"
+    ],
+    "explanation": "Porównujesz dwie rzeczy. Przed długim przymiotnikiem postaw more. exciting → more exciting.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 54–55. Ćwiczenia, s. 33.",
+    "ruleId": "comparative"
+  },
+  {
+    "id": "world-9-2",
+    "kind": "grammar",
+    "prompt": "Wybierz właściwą formę (expensive).\n\nThis trip is ___ than a day at home.",
+    "answers": [
+      "more expensive"
+    ],
+    "options": [
+      "expensive",
+      "most expensive",
+      "more expensive"
+    ],
+    "explanation": "Porównujesz dwie rzeczy. Przed długim przymiotnikiem postaw more. expensive → more expensive.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 54–55. Ćwiczenia, s. 33.",
+    "ruleId": "comparative"
+  },
+  {
+    "id": "world-9-3",
+    "kind": "grammar",
+    "prompt": "Wybierz właściwą formę (dangerous).\n\nClimbing is ___ than walking.",
+    "answers": [
+      "more dangerous"
+    ],
+    "options": [
+      "most dangerous",
+      "more dangerous",
+      "dangerous"
+    ],
+    "explanation": "Porównujesz dwie rzeczy. Przed długim przymiotnikiem postaw more. dangerous → more dangerous.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 54–55. Ćwiczenia, s. 33.",
+    "ruleId": "comparative"
+  },
+  {
+    "id": "world-10-1",
+    "kind": "grammar",
+    "prompt": "Wybierz właściwą formę (hot).\n\nToday is ___ than yesterday.",
+    "answers": [
+      "hotter"
+    ],
+    "options": [
+      "hot",
+      "hottest",
+      "hotter"
+    ],
+    "explanation": "Porównujesz dwie rzeczy. Podwój ostatnią spółgłoskę i dodaj -er. hot → hotter.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 54–55. Ćwiczenia, s. 33.",
+    "ruleId": "adjective-spelling"
+  },
+  {
+    "id": "world-10-2",
+    "kind": "grammar",
+    "prompt": "Wybierz właściwą formę (easy).\n\nThis game is ___ than that game.",
+    "answers": [
+      "easier"
+    ],
+    "options": [
+      "easiest",
+      "easier",
+      "easy"
+    ],
+    "explanation": "Porównujesz dwie rzeczy. Zmień y po spółgłosce na i i dodaj -er. easy → easier.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 54–55. Ćwiczenia, s. 33.",
+    "ruleId": "adjective-spelling"
+  },
+  {
+    "id": "world-10-3",
+    "kind": "grammar",
+    "prompt": "Wybierz właściwą formę (safe).\n\nThe blue path is ___ than the red path.",
+    "answers": [
+      "safer"
+    ],
+    "options": [
+      "safer",
+      "safe",
+      "safest"
+    ],
+    "explanation": "Porównujesz dwie rzeczy. Po końcowym e wystarczy -r. safe → safer.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 54–55. Ćwiczenia, s. 33.",
+    "ruleId": "adjective-spelling"
+  },
+  {
+    "id": "world-12-1",
+    "kind": "grammar",
+    "prompt": "Wybierz właściwą formę (good).\n\nMy next score is ___ than my first score.",
+    "answers": [
+      "better"
+    ],
+    "options": [
+      "better",
+      "good",
+      "best"
+    ],
+    "explanation": "Porównujesz dwie rzeczy. To forma nieregularna. good → better.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 54–55. Ćwiczenia, s. 33.",
+    "ruleId": "adjective-irregular"
+  },
+  {
+    "id": "world-12-2",
+    "kind": "grammar",
+    "prompt": "Wybierz właściwą formę (bad).\n\nThe weather is ___ than yesterday.",
+    "answers": [
+      "worse"
+    ],
+    "options": [
+      "bad",
+      "worst",
+      "worse"
+    ],
+    "explanation": "Porównujesz dwie rzeczy. To forma nieregularna. bad → worse.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 54–55. Ćwiczenia, s. 33.",
+    "ruleId": "adjective-irregular"
+  },
+  {
+    "id": "world-13-1",
+    "kind": "grammar",
+    "prompt": "Pogratuluj Mai. You are at the top! ___!",
+    "answers": [
+      "Well done"
+    ],
+    "options": [
+      "Hold on",
+      "No way",
+      "Well done"
+    ],
+    "explanation": "Maja dotarła na szczyt. Pogratuluj jej słowami Well done!",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 54–55. Ćwiczenia, s. 33."
+  },
+  {
+    "id": "world-14-1",
+    "kind": "grammar",
+    "prompt": "Wybierz właściwą formę (fast).\n\nThe tiger is the ___ of all the runners.",
+    "answers": [
+      "fastest"
+    ],
+    "options": [
+      "faster",
+      "fastest",
+      "fast"
+    ],
+    "explanation": "Wybierasz rekordzistę w grupie. Do krótkiego przymiotnika dodaj -est. fast → fastest.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 56–57. Ćwiczenia, s. 34.",
+    "ruleId": "superlative"
+  },
+  {
+    "id": "world-14-2",
+    "kind": "grammar",
+    "prompt": "Wybierz właściwą formę (strong).\n\nThis elephant is the ___ animal here.",
+    "answers": [
+      "strongest"
+    ],
+    "options": [
+      "strongest",
+      "strong",
+      "stronger"
+    ],
+    "explanation": "Wybierasz rekordzistę w grupie. Do krótkiego przymiotnika dodaj -est. strong → strongest.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 56–57. Ćwiczenia, s. 34.",
+    "ruleId": "superlative"
+  },
+  {
+    "id": "world-16-1",
+    "kind": "grammar",
+    "prompt": "Wybierz właściwą formę (beautiful).\n\nThis bird is the ___ of all the birds here.",
+    "answers": [
+      "most beautiful"
+    ],
+    "options": [
+      "beautiful",
+      "more beautiful",
+      "most beautiful"
+    ],
+    "explanation": "Wybierasz rekordzistę w grupie. Przed długim przymiotnikiem postaw most. beautiful → most beautiful.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 56–57. Ćwiczenia, s. 34.",
+    "ruleId": "superlative"
+  },
+  {
+    "id": "world-16-2",
+    "kind": "grammar",
+    "prompt": "Wybierz właściwą formę (intelligent).\n\nThe monkey is the ___ animal in our story.",
+    "answers": [
+      "most intelligent"
+    ],
+    "options": [
+      "more intelligent",
+      "most intelligent",
+      "intelligent"
+    ],
+    "explanation": "Wybierasz rekordzistę w grupie. Przed długim przymiotnikiem postaw most. intelligent → most intelligent.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 56–57. Ćwiczenia, s. 34.",
+    "ruleId": "superlative"
+  },
+  {
+    "id": "world-17-1",
+    "kind": "grammar",
+    "prompt": "Wybierz właściwą formę (good).\n\nThis is the ___ day of the trip!",
+    "answers": [
+      "best"
+    ],
+    "options": [
+      "better",
+      "best",
+      "good"
+    ],
+    "explanation": "Wybierasz rekordzistę w grupie. To forma nieregularna. good → best.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 56–57. Ćwiczenia, s. 34.",
+    "ruleId": "adjective-irregular"
+  },
+  {
+    "id": "world-17-2",
+    "kind": "grammar",
+    "prompt": "Wybierz właściwą formę (bad).\n\nThis is the ___ photo in my album.",
+    "answers": [
+      "worst"
+    ],
+    "options": [
+      "worst",
+      "bad",
+      "worse"
+    ],
+    "explanation": "Wybierasz rekordzistę w grupie. To forma nieregularna. bad → worst.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 56–57. Ćwiczenia, s. 34.",
+    "ruleId": "adjective-irregular"
+  },
+  {
+    "id": "world-17-3",
+    "kind": "grammar",
+    "prompt": "Wybierz właściwą formę (warm).\n\nJuly is the ___ month here.",
+    "answers": [
+      "warmest"
+    ],
+    "options": [
+      "warm",
+      "warmer",
+      "warmest"
+    ],
+    "explanation": "Wybierasz rekordzistę w grupie. Do krótkiego przymiotnika dodaj -est. warm → warmest.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 56–57. Ćwiczenia, s. 34.",
+    "ruleId": "superlative"
+  },
+  {
+    "id": "world-18-1",
+    "kind": "grammar",
+    "prompt": "Wybierz właściwą formę (funny).\n\nAlbert is the ___ cat in the show.",
+    "answers": [
+      "funniest"
+    ],
+    "options": [
+      "funniest",
+      "funny",
+      "funnier"
+    ],
+    "explanation": "Wybierasz rekordzistę w grupie. Zmień y po spółgłosce na i i dodaj -est. funny → funniest.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 56–57. Ćwiczenia, s. 34.",
+    "ruleId": "adjective-spelling"
+  },
+  {
+    "id": "world-18-2",
+    "kind": "grammar",
+    "prompt": "Wybierz właściwą formę (big).\n\nThis is the ___ snake in the zoo.",
+    "answers": [
+      "biggest"
+    ],
+    "options": [
+      "big",
+      "bigger",
+      "biggest"
+    ],
+    "explanation": "Wybierasz rekordzistę w grupie. Podwój ostatnią spółgłoskę i dodaj -est. big → biggest.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 56–57. Ćwiczenia, s. 34.",
+    "ruleId": "adjective-spelling"
+  },
+  {
+    "id": "world-18-3",
+    "kind": "grammar",
+    "prompt": "Wybierz właściwą formę (cute).\n\nThis is the ___ kitten of all.",
+    "answers": [
+      "cutest"
+    ],
+    "options": [
+      "cuter",
+      "cutest",
+      "cute"
+    ],
+    "explanation": "Wybierasz rekordzistę w grupie. Po końcowym e wystarczy -st. cute → cutest.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 56–57. Ćwiczenia, s. 34.",
+    "ruleId": "adjective-spelling"
+  },
+  {
+    "id": "world-18-4",
+    "kind": "grammar",
+    "prompt": "Wybierz właściwą formę (friendly).\n\nMaja is the ___ cat here.",
+    "answers": [
+      "friendliest"
+    ],
+    "options": [
+      "friendliest",
+      "friendly",
+      "friendlier"
+    ],
+    "explanation": "Wybierasz rekordzistę w grupie. Zmień y po spółgłosce na i i dodaj -est. friendly → friendliest.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 56–57. Ćwiczenia, s. 34.",
+    "ruleId": "adjective-spelling"
+  },
+  {
+    "id": "world-20-1",
+    "kind": "grammar",
+    "prompt": "Wybierz właściwą formę (long).\n\nThis python is ___ than that snake.",
+    "answers": [
+      "longer"
+    ],
+    "options": [
+      "longest",
+      "longer",
+      "long"
+    ],
+    "explanation": "Porównujesz dwie rzeczy. Do krótkiego przymiotnika dodaj -er. long → longer.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 56–57. Ćwiczenia, s. 34.",
+    "ruleId": "comparative"
+  },
+  {
+    "id": "world-20-2",
+    "kind": "grammar",
+    "prompt": "Wybierz właściwą formę (long).\n\nThis python is the ___ snake here.",
+    "answers": [
+      "longest"
+    ],
+    "options": [
+      "longest",
+      "long",
+      "longer"
+    ],
+    "explanation": "Wybierasz rekordzistę w grupie. Do krótkiego przymiotnika dodaj -est. long → longest.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 56–57. Ćwiczenia, s. 34.",
+    "ruleId": "superlative"
+  },
+  {
+    "id": "world-20-3",
+    "kind": "grammar",
+    "prompt": "Wybierz właściwą formę (dangerous).\n\nThe lion is ___ than a rabbit.",
+    "answers": [
+      "more dangerous"
+    ],
+    "options": [
+      "dangerous",
+      "most dangerous",
+      "more dangerous"
+    ],
+    "explanation": "Porównujesz dwie rzeczy. Przed długim przymiotnikiem postaw more. dangerous → more dangerous.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 56–57. Ćwiczenia, s. 34.",
+    "ruleId": "comparative"
+  },
+  {
+    "id": "world-20-4",
+    "kind": "grammar",
+    "prompt": "Wybierz właściwą formę (dangerous).\n\nThe lion is the ___ animal in this story.",
+    "answers": [
+      "most dangerous"
+    ],
+    "options": [
+      "more dangerous",
+      "most dangerous",
+      "dangerous"
+    ],
+    "explanation": "Wybierasz rekordzistę w grupie. Przed długim przymiotnikiem postaw most. dangerous → most dangerous.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 56–57. Ćwiczenia, s. 34.",
+    "ruleId": "superlative"
+  },
+  {
+    "id": "world-20-5",
+    "kind": "grammar",
+    "prompt": "This is ___ fastest penguin in our zoo.",
+    "answers": [
+      "the"
+    ],
+    "options": [
+      "the",
+      "a",
+      "an"
+    ],
+    "explanation": "Przed fastest w takim porównaniu potrzebujesz the.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 56–57. Ćwiczenia, s. 34.",
+    "ruleId": "superlative"
+  },
+  {
+    "id": "world-20-6",
+    "kind": "grammar",
+    "prompt": "My cat is stronger ___ your cat.",
+    "answers": [
+      "than"
+    ],
+    "options": [
+      "then",
+      "the",
+      "than"
+    ],
+    "explanation": "Stronger than znaczy silniejszy niż.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 56–57. Ćwiczenia, s. 34.",
+    "ruleId": "comparative"
+  },
+  {
+    "id": "world-21-1",
+    "kind": "grammar",
+    "prompt": "What's your ___ film? (ulubiony)",
+    "answers": [
+      "favourite"
+    ],
+    "options": [
+      "favourite",
+      "prefer",
+      "think"
+    ],
+    "explanation": "Favourite opisuje film, który lubisz najbardziej.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 58. Ćwiczenia, s. 35."
+  },
+  {
+    "id": "world-22-1",
+    "kind": "grammar",
+    "prompt": "I ___ cartoons to action films.",
+    "answers": [
+      "prefer"
+    ],
+    "options": [
+      "think",
+      "agree",
+      "prefer"
+    ],
+    "explanation": "Prefer A to B oznacza, że wolisz A od B.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 58. Ćwiczenia, s. 35."
+  },
+  {
+    "id": "world-25-1",
+    "kind": "grammar",
+    "prompt": "One minute is sixty ___.",
+    "answers": [
+      "seconds"
+    ],
+    "options": [
+      "metres",
+      "minutes",
+      "seconds"
+    ],
+    "explanation": "Minuta składa się z sześćdziesięciu sekund.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 59. Ćwiczenia, s. 36."
+  },
+  {
+    "id": "world-26-1",
+    "kind": "grammar",
+    "prompt": "This tortoise is 90 years ___.",
+    "answers": [
+      "old"
+    ],
+    "options": [
+      "long",
+      "old",
+      "high"
+    ],
+    "explanation": "Po liczbie lat stawiamy old, gdy podajemy wiek.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 59. Ćwiczenia, s. 36."
+  },
+  {
+    "id": "world-29-1",
+    "kind": "grammar",
+    "prompt": "We ___ like snow. (oboje)",
+    "answers": [
+      "both"
+    ],
+    "options": [
+      "too",
+      "both",
+      "similar"
+    ],
+    "explanation": "Both przed like mówi, że oboje lubicie śnieg.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 60. Ćwiczenia, s. 37."
+  },
+  {
+    "id": "world-29-2",
+    "kind": "grammar",
+    "prompt": "Our cats look ___. (podobnie)",
+    "answers": [
+      "similar"
+    ],
+    "options": [
+      "similar",
+      "both",
+      "also"
+    ],
+    "explanation": "Look similar znaczy wyglądać podobnie.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 60. Ćwiczenia, s. 37."
+  },
+  {
+    "id": "world-29-3",
+    "kind": "grammar",
+    "prompt": "We are similar ___ some ways.",
+    "answers": [
+      "in"
+    ],
+    "options": [
+      "on",
+      "at",
+      "in"
+    ],
+    "explanation": "In some ways znaczy pod pewnymi względami.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 60. Ćwiczenia, s. 37."
+  },
+  {
+    "id": "world-30-1",
+    "kind": "grammar",
+    "prompt": "My best friend ___ called Albert.",
+    "answers": [
+      "is"
+    ],
+    "options": [
+      "is",
+      "are",
+      "am"
+    ],
+    "explanation": "My best friend to jedna osoba. Użyj is called, czyli ma na imię.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 60. Ćwiczenia, s. 37."
+  },
+  {
+    "id": "world-30-2",
+    "kind": "grammar",
+    "prompt": "We ___ a lot of fun together.",
+    "answers": [
+      "have"
+    ],
+    "options": [
+      "has",
+      "having",
+      "have"
+    ],
+    "explanation": "Po we użyj have. Have fun znaczy dobrze się bawić.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 60. Ćwiczenia, s. 37."
+  },
+  {
+    "id": "world-30-3",
+    "kind": "grammar",
+    "prompt": "We both ___ swimming.",
+    "answers": [
+      "like"
+    ],
+    "options": [
+      "liking",
+      "like",
+      "likes"
+    ],
+    "explanation": "We both oznacza my oboje. Przy we używamy like.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 60. Ćwiczenia, s. 37."
+  },
+  {
+    "id": "world-30-4",
+    "kind": "grammar",
+    "prompt": "I like snow, ___ Albert likes hot days.",
+    "answers": [
+      "but"
+    ],
+    "options": [
+      "but",
+      "because",
+      "so"
+    ],
+    "explanation": "But łączy dwa różne upodobania i oznacza „ale”.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 60. Ćwiczenia, s. 37."
+  },
+  {
+    "id": "world-30-5",
+    "kind": "grammar",
+    "prompt": "Wybierz właściwą formę (young).\n\nAlbert is ___ than me.",
+    "answers": [
+      "younger"
+    ],
+    "options": [
+      "young",
+      "youngest",
+      "younger"
+    ],
+    "explanation": "Porównujesz dwie rzeczy. Do krótkiego przymiotnika dodaj -er. young → younger.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 60. Ćwiczenia, s. 37.",
+    "ruleId": "comparative"
+  },
+  {
+    "id": "world-30-6",
+    "kind": "grammar",
+    "prompt": "Wybierz właściwą formę (funny).\n\nHe is the ___ cat in our family.",
+    "answers": [
+      "funniest"
+    ],
+    "options": [
+      "funnier",
+      "funniest",
+      "funny"
+    ],
+    "explanation": "Wybierasz rekordzistę w grupie. Zmień y po spółgłosce na i i dodaj -est. funny → funniest.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 60. Ćwiczenia, s. 37.",
+    "ruleId": "adjective-spelling"
+  },
+  {
+    "id": "world-32-1",
+    "kind": "grammar",
+    "prompt": "We go ___ on a snowy mountain.",
+    "answers": [
+      "skiing"
+    ],
+    "options": [
+      "kayaking",
+      "skiing",
+      "surfing"
+    ],
+    "explanation": "Na ośnieżonej górze jeździmy na nartach.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 62–63."
+  },
+  {
+    "id": "world-32-2",
+    "kind": "grammar",
+    "prompt": "We want to go kayaking. We need a ___.",
+    "answers": [
+      "kayak"
+    ],
+    "options": [
+      "kayak",
+      "ticket office",
+      "pyramid"
+    ],
+    "explanation": "Do pływania kajakiem potrzebujesz kajaka.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 62–63."
+  },
+  {
+    "id": "world-33-1",
+    "kind": "grammar",
+    "prompt": "Wybierz właściwą formę (cheap).\n\nThe red ticket is ___ than the blue one.",
+    "answers": [
+      "cheaper"
+    ],
+    "options": [
+      "cheaper",
+      "cheap",
+      "cheapest"
+    ],
+    "explanation": "Porównujesz dwie rzeczy. Do krótkiego przymiotnika dodaj -er. cheap → cheaper.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 62–63.",
+    "ruleId": "comparative"
+  },
+  {
+    "id": "world-33-2",
+    "kind": "grammar",
+    "prompt": "Wybierz właściwą formę (expensive).\n\nThis is the ___ trip of all.",
+    "answers": [
+      "most expensive"
+    ],
+    "options": [
+      "expensive",
+      "more expensive",
+      "most expensive"
+    ],
+    "explanation": "Wybierasz rekordzistę w grupie. Przed długim przymiotnikiem postaw most. expensive → most expensive.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 62–63.",
+    "ruleId": "superlative"
+  },
+  {
+    "id": "world-33-3",
+    "kind": "grammar",
+    "prompt": "Wybierz właściwą formę (easy).\n\nThe first route is ___ than the second.",
+    "answers": [
+      "easier"
+    ],
+    "options": [
+      "easiest",
+      "easier",
+      "easy"
+    ],
+    "explanation": "Porównujesz dwie rzeczy. Zmień y po spółgłosce na i i dodaj -er. easy → easier.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 62–63.",
+    "ruleId": "adjective-spelling"
+  },
+  {
+    "id": "world-33-4",
+    "kind": "grammar",
+    "prompt": "Wybierz właściwą formę (safe).\n\nThis is the ___ path in the forest.",
+    "answers": [
+      "safest"
+    ],
+    "options": [
+      "safest",
+      "safe",
+      "safer"
+    ],
+    "explanation": "Wybierasz rekordzistę w grupie. Po końcowym e wystarczy -st. safe → safest.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 62–63.",
+    "ruleId": "adjective-spelling"
+  },
+  {
+    "id": "world-33-5",
+    "kind": "grammar",
+    "prompt": "Wybierz właściwą formę (good).\n\nOur hotel is ___ than yours.",
+    "answers": [
+      "better"
+    ],
+    "options": [
+      "good",
+      "best",
+      "better"
+    ],
+    "explanation": "Porównujesz dwie rzeczy. To forma nieregularna. good → better.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 62–63.",
+    "ruleId": "adjective-irregular"
+  },
+  {
+    "id": "world-33-6",
+    "kind": "grammar",
+    "prompt": "Wybierz właściwą formę (bad).\n\nThis is the ___ road on the island.",
+    "answers": [
+      "worst"
+    ],
+    "options": [
+      "worse",
+      "worst",
+      "bad"
+    ],
+    "explanation": "Wybierasz rekordzistę w grupie. To forma nieregularna. bad → worst.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 62–63.",
+    "ruleId": "adjective-irregular"
+  },
+  {
+    "id": "world-36-1",
+    "kind": "grammar",
+    "prompt": "One metre is a hundred ___.",
+    "answers": [
+      "centimetres"
+    ],
+    "options": [
+      "centimetres",
+      "seconds",
+      "minutes"
+    ],
+    "explanation": "W jednym metrze mieści się sto centymetrów.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 62–63."
+  },
+  {
+    "id": "world-36-2",
+    "kind": "grammar",
+    "prompt": "Wybierz właściwą formę (old).\n\nMy tortoise is ___ than my cat.",
+    "answers": [
+      "older"
+    ],
+    "options": [
+      "old",
+      "oldest",
+      "older"
+    ],
+    "explanation": "Porównujesz dwie rzeczy. Do krótkiego przymiotnika dodaj -er. old → older.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 62–63.",
+    "ruleId": "comparative"
+  },
+  {
+    "id": "world-36-3",
+    "kind": "grammar",
+    "prompt": "Wybierz właściwą formę (high).\n\nThis is the ___ building in town.",
+    "answers": [
+      "highest"
+    ],
+    "options": [
+      "higher",
+      "highest",
+      "high"
+    ],
+    "explanation": "Wybierasz rekordzistę w grupie. Do krótkiego przymiotnika dodaj -est. high → highest.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 62–63.",
+    "ruleId": "superlative"
+  },
+  {
+    "id": "world-36-4",
+    "kind": "grammar",
+    "prompt": "Wybierz właściwą formę (exciting).\n\nThis game is ___ than that cartoon.",
+    "answers": [
+      "more exciting"
+    ],
+    "options": [
+      "more exciting",
+      "exciting",
+      "most exciting"
+    ],
+    "explanation": "Porównujesz dwie rzeczy. Przed długim przymiotnikiem postaw more. exciting → more exciting.",
+    "requires": [
+      "unit-4-big-world"
+    ],
+    "caseSensitive": false,
+    "source": "Adaptacja. Podręcznik, s. 62–63.",
+    "ruleId": "comparative"
+  }
+]

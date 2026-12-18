@@ -2,6 +2,8 @@
 
 ## Stan obecny
 
+Po Technology for all dostępny jest lokalny szkic [Big world](big-world.md) (`unit-4-big-world`). Mapa obejmuje lekcje 4.1–4.6 i powtórkę. Każdą lekcję można wybrać osobno do kartkówki.
+
 Po Food w rejestrze jest lokalny szkic działu 3 **Technology for all** (`unit-3-technology`). Ma jedną mapę i sześć Kocich treningów z dostępem do przećwiczonych zadań z wcześniejszych map tego kursu. [Karta materiałów Technology for all](technology-for-all.md).
 
 D-54: cztery historyjki Food stanowią całe lekcje z kocimi rozmówcami. D-52 pozwala aktualizować również treść ukończonych lekcji bez odebrania ukończeń i gwiazdek; wcześniejsze ograniczenie do lekcji nieukończonych poniżej jest opisem etapu 4. [Bieżące reguły nauki](../03-nauka.md), [materiały Food](../materialy-food.md).
