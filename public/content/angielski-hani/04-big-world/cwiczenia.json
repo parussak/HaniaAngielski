@@ -154,7 +154,7 @@
   {
     "id": "world-5-3",
     "kind": "grammar",
-    "prompt": "We are making a sandcastle on the ___.",
+    "prompt": "We are making a sandcastle (zamek z piasku) on the ___.",
     "answers": [
       "beach"
     ],
@@ -220,7 +220,7 @@
       "cheapest",
       "cheaply"
     ],
-    "explanation": "Dwa bilety porównujesz za pomocą cheaper, czyli tańszy.",
+    "explanation": "Ceny £2 i £10 podpowiadają, że porównujesz dwa bilety. Ten za £2 jest tańszy, więc do cheap dodaj -er i otrzymasz cheaper.",
     "requires": [
       "unit-4-big-world"
     ],
@@ -259,7 +259,7 @@
       "higher",
       "high"
     ],
-    "explanation": "Porównujesz dwie rzeczy. Do krótkiego przymiotnika dodaj -er. high → higher.",
+    "explanation": "Than oznacza „niż” i łączy porównywane ściany. Do high dodaj -er, żeby powiedzieć „wyższa” – higher.",
     "requires": [
       "unit-4-big-world"
     ],
@@ -279,7 +279,7 @@
       "that",
       "then"
     ],
-    "explanation": "Than oznacza „niż”. Then oznacza „potem”.",
+    "explanation": "Safer znaczy „bezpieczniejsza”. Żeby powiedzieć „bezpieczniejsza niż tamta trasa”, po safer wstaw than.",
     "requires": [
       "unit-4-big-world"
     ],
@@ -299,7 +299,7 @@
       "exciting",
       "most exciting"
     ],
-    "explanation": "Porównujesz dwie rzeczy. Przed długim przymiotnikiem postaw more. exciting → more exciting.",
+    "explanation": "Than podpowiada, że porównujesz pływanie kajakiem z jazdą na rowerze. Przed długim przymiotnikiem exciting wstaw more, a otrzymasz more exciting.",
     "requires": [
       "unit-4-big-world"
     ],
@@ -319,7 +319,7 @@
       "most expensive",
       "more expensive"
     ],
-    "explanation": "Porównujesz dwie rzeczy. Przed długim przymiotnikiem postaw more. expensive → more expensive.",
+    "explanation": "Than łączy wycieczkę i dzień w domu. Żeby powiedzieć „droższa”, przed expensive dodaj more – more expensive.",
     "requires": [
       "unit-4-big-world"
     ],
@@ -339,7 +339,7 @@
       "more dangerous",
       "dangerous"
     ],
-    "explanation": "Porównujesz dwie rzeczy. Przed długim przymiotnikiem postaw more. dangerous → more dangerous.",
+    "explanation": "Than wskazuje, że porównujesz wspinaczkę z chodzeniem. Dangerous jest długim przymiotnikiem, więc „bardziej niebezpieczna” to more dangerous.",
     "requires": [
       "unit-4-big-world"
     ],
@@ -359,7 +359,7 @@
       "hottest",
       "hotter"
     ],
-    "explanation": "Porównujesz dwie rzeczy. Podwój ostatnią spółgłoskę i dodaj -er. hot → hotter.",
+    "explanation": "Than podpowiada, że porównujesz dzisiejszą temperaturę z wczorajszą. W hot po krótkim o stoi jedno t, więc podwój t i dodaj -er – hotter.",
     "requires": [
       "unit-4-big-world"
     ],
@@ -379,7 +379,7 @@
       "easier",
       "easy"
     ],
-    "explanation": "Porównujesz dwie rzeczy. Zmień y po spółgłosce na i i dodaj -er. easy → easier.",
+    "explanation": "Than podpowiada, że jedna gra jest łatwiejsza od drugiej. W easy przed y stoi spółgłoska s, więc zamień y na i i dodaj -er – easier.",
     "requires": [
       "unit-4-big-world"
     ],
@@ -399,7 +399,7 @@
       "safe",
       "safest"
     ],
-    "explanation": "Porównujesz dwie rzeczy. Po końcowym e wystarczy -r. safe → safer.",
+    "explanation": "Than łączy niebieską ścieżkę z czerwoną. Safe kończy się na e, więc dodaj tylko -r, żeby otrzymać safer.",
     "requires": [
       "unit-4-big-world"
     ],
@@ -419,7 +419,7 @@
       "good",
       "best"
     ],
-    "explanation": "Porównujesz dwie rzeczy. To forma nieregularna. good → better.",
+    "explanation": "Than podpowiada, że porównujesz kolejny wynik z pierwszym. Good ma nieregularną formę better, czyli „lepszy”.",
     "requires": [
       "unit-4-big-world"
     ],
@@ -439,7 +439,7 @@
       "worst",
       "worse"
     ],
-    "explanation": "Porównujesz dwie rzeczy. To forma nieregularna. bad → worse.",
+    "explanation": "Than yesterday oznacza „niż wczoraj”, więc porównujesz pogodę w dwóch dniach. Bad zmienia się w worse, czyli „gorsza”.",
     "requires": [
       "unit-4-big-world"
     ],
@@ -469,7 +469,7 @@
   {
     "id": "world-14-1",
     "kind": "grammar",
-    "prompt": "Wybierz właściwą formę (fast).\n\nThe tiger is the ___ of all the runners.",
+    "prompt": "Wybierz właściwą formę (fast).\n\nThe tiger is the ___ animal of all.",
     "answers": [
       "fastest"
     ],
@@ -478,7 +478,7 @@
       "fastest",
       "fast"
     ],
-    "explanation": "Wybierasz rekordzistę w grupie. Do krótkiego przymiotnika dodaj -est. fast → fastest.",
+    "explanation": "Of all znaczy „ze wszystkich”, więc tygrys wygrywa w całej grupie. Do fast dodaj -est – fastest.",
     "requires": [
       "unit-4-big-world"
     ],
@@ -498,7 +498,7 @@
       "strong",
       "stronger"
     ],
-    "explanation": "Wybierasz rekordzistę w grupie. Do krótkiego przymiotnika dodaj -est. strong → strongest.",
+    "explanation": "The przed luką i here podpowiadają, że słoń jest najsilniejszy ze wszystkich zwierząt tutaj. Do strong dodaj -est – strongest.",
     "requires": [
       "unit-4-big-world"
     ],
@@ -518,7 +518,7 @@
       "more beautiful",
       "most beautiful"
     ],
-    "explanation": "Wybierasz rekordzistę w grupie. Przed długim przymiotnikiem postaw most. beautiful → most beautiful.",
+    "explanation": "Of all the birds oznacza „ze wszystkich ptaków”. Żeby wskazać najpiękniejszego, po the wpisz most beautiful, bo beautiful jest długim przymiotnikiem.",
     "requires": [
       "unit-4-big-world"
     ],
@@ -538,7 +538,7 @@
       "most intelligent",
       "intelligent"
     ],
-    "explanation": "Wybierasz rekordzistę w grupie. Przed długim przymiotnikiem postaw most. intelligent → most intelligent.",
+    "explanation": "In our story wyznacza grupę zwierząt z opowieści, a the wskazuje na rekordzistkę. Przed długim intelligent dodaj most – most intelligent.",
     "requires": [
       "unit-4-big-world"
     ],
@@ -558,7 +558,7 @@
       "best",
       "good"
     ],
-    "explanation": "Wybierasz rekordzistę w grupie. To forma nieregularna. good → best.",
+    "explanation": "Of the trip podpowiada, że wybierasz najlepszy dzień całej wycieczki. Stopień najwyższy od good to best, a the już jest w zdaniu.",
     "requires": [
       "unit-4-big-world"
     ],
@@ -578,7 +578,7 @@
       "bad",
       "worse"
     ],
-    "explanation": "Wybierasz rekordzistę w grupie. To forma nieregularna. bad → worst.",
+    "explanation": "In my album wskazuje, spośród których zdjęć wybierasz najgorsze. Bad ma nieregularny stopień najwyższy, więc po the wpisz worst.",
     "requires": [
       "unit-4-big-world"
     ],
@@ -598,7 +598,7 @@
       "warmer",
       "warmest"
     ],
-    "explanation": "Wybierasz rekordzistę w grupie. Do krótkiego przymiotnika dodaj -est. warm → warmest.",
+    "explanation": "The przed luką i słowo here podpowiadają, że lipiec to najcieplejszy miesiąc w tym miejscu. Do warm dodaj -est – warmest.",
     "requires": [
       "unit-4-big-world"
     ],
@@ -618,7 +618,7 @@
       "funny",
       "funnier"
     ],
-    "explanation": "Wybierasz rekordzistę w grupie. Zmień y po spółgłosce na i i dodaj -est. funny → funniest.",
+    "explanation": "In the show podpowiada, że Albert jest najzabawniejszym kotem na pokazie. W funny zamień y po spółgłosce na i i dodaj -est – funniest.",
     "requires": [
       "unit-4-big-world"
     ],
@@ -638,7 +638,7 @@
       "bigger",
       "biggest"
     ],
-    "explanation": "Wybierasz rekordzistę w grupie. Podwój ostatnią spółgłoskę i dodaj -est. big → biggest.",
+    "explanation": "In the zoo wskazuje na wszystkie węże w zoo, a the wyróżnia największego. W big po krótkim i podwój g i dodaj -est – biggest.",
     "requires": [
       "unit-4-big-world"
     ],
@@ -658,7 +658,7 @@
       "cutest",
       "cute"
     ],
-    "explanation": "Wybierasz rekordzistę w grupie. Po końcowym e wystarczy -st. cute → cutest.",
+    "explanation": "Of all podpowiada, że wybierasz najsłodszego kociaka ze wszystkich. Cute kończy się na e, więc dodaj tylko -st – cutest.",
     "requires": [
       "unit-4-big-world"
     ],
@@ -678,7 +678,7 @@
       "friendly",
       "friendlier"
     ],
-    "explanation": "Wybierasz rekordzistę w grupie. Zmień y po spółgłosce na i i dodaj -est. friendly → friendliest.",
+    "explanation": "The przed luką i here wskazują, że Maja jest najbardziej przyjazna ze wszystkich tutejszych kotów. W friendly zamień końcowe y na i i dodaj -est – friendliest.",
     "requires": [
       "unit-4-big-world"
     ],
@@ -698,7 +698,7 @@
       "longer",
       "long"
     ],
-    "explanation": "Porównujesz dwie rzeczy. Do krótkiego przymiotnika dodaj -er. long → longer.",
+    "explanation": "Than podpowiada, że porównujesz długość pytona i drugiego węża. Do long dodaj -er – longer znaczy „dłuższy”.",
     "requires": [
       "unit-4-big-world"
     ],
@@ -718,7 +718,7 @@
       "long",
       "longer"
     ],
-    "explanation": "Wybierasz rekordzistę w grupie. Do krótkiego przymiotnika dodaj -est. long → longest.",
+    "explanation": "The przed luką i here wskazują na najdłuższego ze wszystkich tutejszych węży. Do long dodaj -est – longest.",
     "requires": [
       "unit-4-big-world"
     ],
@@ -738,7 +738,7 @@
       "most dangerous",
       "more dangerous"
     ],
-    "explanation": "Porównujesz dwie rzeczy. Przed długim przymiotnikiem postaw more. dangerous → more dangerous.",
+    "explanation": "Than łączy dwa porównywane zwierzęta, lwa i królika. Przed długim dangerous dodaj more – more dangerous znaczy „bardziej niebezpieczny”.",
     "requires": [
       "unit-4-big-world"
     ],
@@ -758,7 +758,7 @@
       "most dangerous",
       "dangerous"
     ],
-    "explanation": "Wybierasz rekordzistę w grupie. Przed długim przymiotnikiem postaw most. dangerous → most dangerous.",
+    "explanation": "In this story wskazuje na zwierzęta z opowieści, a the wyróżnia najniebezpieczniejsze z nich. Dangerous jest długie, więc po the wpisz most dangerous.",
     "requires": [
       "unit-4-big-world"
     ],
@@ -778,7 +778,7 @@
       "a",
       "an"
     ],
-    "explanation": "Przed fastest w takim porównaniu potrzebujesz the.",
+    "explanation": "Fastest oznacza „najszybszy”, a in our zoo wskazuje na grupę pingwinów. Przed fastest wstaw the, bo mowa o rekordziście w tej grupie.",
     "requires": [
       "unit-4-big-world"
     ],
@@ -798,7 +798,7 @@
       "the",
       "than"
     ],
-    "explanation": "Stronger than znaczy silniejszy niż.",
+    "explanation": "Stronger znaczy „silniejszy” i podpowiada, że porównujesz dwa koty. Między stronger a your cat wstaw than, czyli „niż”.",
     "requires": [
       "unit-4-big-world"
     ],
@@ -1027,7 +1027,7 @@
       "youngest",
       "younger"
     ],
-    "explanation": "Porównujesz dwie rzeczy. Do krótkiego przymiotnika dodaj -er. young → younger.",
+    "explanation": "Than me oznacza „niż ja”, więc porównujesz wiek Alberta ze swoim. Do young dodaj -er – younger znaczy „młodszy”.",
     "requires": [
       "unit-4-big-world"
     ],
@@ -1047,7 +1047,7 @@
       "funniest",
       "funny"
     ],
-    "explanation": "Wybierasz rekordzistę w grupie. Zmień y po spółgłosce na i i dodaj -est. funny → funniest.",
+    "explanation": "In our family podpowiada, że chodzi o najzabawniejszego kota w rodzinie. W funny zamień y po spółgłosce na i i dodaj -est – funniest.",
     "requires": [
       "unit-4-big-world"
     ],
@@ -1086,7 +1086,7 @@
       "ticket office",
       "pyramid"
     ],
-    "explanation": "Do pływania kajakiem potrzebujesz kajaka.",
+    "explanation": "Do pływania kajakiem potrzebujesz kajaka. Kayak to też nazwa łódki — kajak.",
     "requires": [
       "unit-4-big-world"
     ],
@@ -1105,7 +1105,7 @@
       "cheap",
       "cheapest"
     ],
-    "explanation": "Porównujesz dwie rzeczy. Do krótkiego przymiotnika dodaj -er. cheap → cheaper.",
+    "explanation": "Than podpowiada, że porównujesz cenę czerwonego i niebieskiego biletu. Do cheap dodaj -er – cheaper znaczy „tańszy”.",
     "requires": [
       "unit-4-big-world"
     ],
@@ -1125,7 +1125,7 @@
       "more expensive",
       "most expensive"
     ],
-    "explanation": "Wybierasz rekordzistę w grupie. Przed długim przymiotnikiem postaw most. expensive → most expensive.",
+    "explanation": "Of all podpowiada, że wybierasz najdroższą wycieczkę ze wszystkich. Przed długim expensive dodaj most, więc w lukę pasuje most expensive.",
     "requires": [
       "unit-4-big-world"
     ],
@@ -1145,7 +1145,7 @@
       "easier",
       "easy"
     ],
-    "explanation": "Porównujesz dwie rzeczy. Zmień y po spółgłosce na i i dodaj -er. easy → easier.",
+    "explanation": "Than the second oznacza „niż druga”, więc porównujesz dwie trasy. W easy zamień y po spółgłosce na i i dodaj -er – easier.",
     "requires": [
       "unit-4-big-world"
     ],
@@ -1165,7 +1165,7 @@
       "safe",
       "safer"
     ],
-    "explanation": "Wybierasz rekordzistę w grupie. Po końcowym e wystarczy -st. safe → safest.",
+    "explanation": "In the forest wskazuje na wszystkie ścieżki w lesie, a the przed luką wyróżnia najbezpieczniejszą. Safe kończy się na e, więc dopisz tylko -st – safest.",
     "requires": [
       "unit-4-big-world"
     ],
@@ -1185,7 +1185,7 @@
       "best",
       "better"
     ],
-    "explanation": "Porównujesz dwie rzeczy. To forma nieregularna. good → better.",
+    "explanation": "Than yours oznacza „niż wasz”, więc porównujesz dwa hotele. Good zmienia się w better, czyli „lepszy”.",
     "requires": [
       "unit-4-big-world"
     ],
@@ -1205,7 +1205,7 @@
       "worst",
       "bad"
     ],
-    "explanation": "Wybierasz rekordzistę w grupie. To forma nieregularna. bad → worst.",
+    "explanation": "On the island wyznacza grupę dróg na wyspie, a the przed luką wskazuje na najgorszą. Stopień najwyższy od bad to worst.",
     "requires": [
       "unit-4-big-world"
     ],
@@ -1244,7 +1244,7 @@
       "oldest",
       "older"
     ],
-    "explanation": "Porównujesz dwie rzeczy. Do krótkiego przymiotnika dodaj -er. old → older.",
+    "explanation": "Than podpowiada, że porównujesz wiek żółwia i kota. Do old dodaj -er – older znaczy „starszy”.",
     "requires": [
       "unit-4-big-world"
     ],
@@ -1255,7 +1255,7 @@
   {
     "id": "world-36-3",
     "kind": "grammar",
-    "prompt": "Wybierz właściwą formę (high).\n\nThis is the ___ building in town.",
+    "prompt": "Wybierz właściwą formę (high).\n\nThis is the ___ mountain in the country.",
     "answers": [
       "highest"
     ],
@@ -1264,7 +1264,7 @@
       "highest",
       "high"
     ],
-    "explanation": "Wybierasz rekordzistę w grupie. Do krótkiego przymiotnika dodaj -est. high → highest.",
+    "explanation": "In the country wskazuje na wszystkie góry w kraju, a the przed luką wyróżnia najwyższą. Do high dodaj -est – highest.",
     "requires": [
       "unit-4-big-world"
     ],
@@ -1284,7 +1284,7 @@
       "exciting",
       "most exciting"
     ],
-    "explanation": "Porównujesz dwie rzeczy. Przed długim przymiotnikiem postaw more. exciting → more exciting.",
+    "explanation": "Than pokazuje, że porównujesz grę z kreskówką. Przed długim exciting dodaj more – more exciting znaczy „bardziej ekscytująca”.",
     "requires": [
       "unit-4-big-world"
     ],

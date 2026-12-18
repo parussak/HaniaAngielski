@@ -733,9 +733,9 @@
     "id": "v-what-about-you",
     "wordId": "what-about-you",
     "distractorIds": [
-      "what-do-you-think-of-cartoons",
-      "whats-your-favourite-film",
-      "youre-right-theyre-silly"
+      "thats-true",
+      "so-what",
+      "i-think-so"
     ],
     "source": "Podręcznik, s. 61, Wordlist."
   },

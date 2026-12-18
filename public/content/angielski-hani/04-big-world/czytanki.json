@@ -21,7 +21,7 @@
       {
         "id": "s3",
         "text": "They are building the tallest tower of toy boats on the water.",
-        "translation": "Budują na wodzie najwyższą wieżę z łódek zabawek."
+        "translation": "Budują na wodzie najwyższą wieżę z zabawkowych łódek."
       },
       {
         "id": "s4",
@@ -148,7 +148,9 @@
       "tallest": "najwyższa",
       "on top": "na szczycie",
       "wet paws": "mokre łapki",
-      "ninety": "dziewięćdziesiąt"
+      "ninety": "dziewięćdziesiąt",
+      "twelve": "dwanaście",
+      "record": "rekord"
     }
   }
 ]

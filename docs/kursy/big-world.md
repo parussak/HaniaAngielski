@@ -6,7 +6,7 @@ Kurs `angielski-hani`, moduł `unit-4-big-world`, folder `public/content/angiels
 
 ## Źródła
 
-Zdjęcia z archiwum „Photos-1-001 (9).zip”. Podręcznik s. 52–63, w tym Wordlist s. 61, oraz zeszyt ćwiczeń s. 32–37. Tytuł i wydanie nieustalone. Brak s. 38–39 oraz dodatkowych zadań ze s. 97. Pominięto materiał zimowy i świąteczny oraz łączną powtórkę działów 3–4.
+Zdjęcia z archiwum „Photos-1-001 (9).zip”. Podręcznik s. 52–63, w tym Wordlist s. 61, oraz zeszyt ćwiczeń s. 32–37. Archiwum zawiera też strony 40–41 zeszytu ćwiczeń (Skills Revision), których moduł nie wykorzystuje. Tytuł i wydanie nieustalone. Brak s. 38–39 oraz dodatkowych zadań ze s. 97. Pominięto materiał zimowy i świąteczny oraz łączną powtórkę działów 3–4.
 
 ## Pokrycie ważnego materiału
 

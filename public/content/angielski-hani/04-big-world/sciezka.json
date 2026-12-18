@@ -541,7 +541,7 @@
         {
           "id": "world-30",
           "title": "Portret przyjaciela",
-          "intro": "Ułóż opis w trzech częściach. Przedstaw przyjaciela, pokaż podobieństwa i wskaż różnice.",
+          "intro": "Uzupełnij opis przyjaciela w trzech częściach.",
           "wordIds": [
             "best",
             "funny"
