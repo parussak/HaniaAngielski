@@ -1,0 +1,19 @@
+{
+  "id": "francuski-hani",
+  "name": "Francuski — podręcznik Hani",
+  "targetLanguage": "fr",
+  "explanationLanguage": "pl",
+  "textbook": {
+    "title": null,
+    "authors": null,
+    "edition": null
+  },
+  "levels": null,
+  "modules": [
+    "07-unite-7"
+  ],
+  "instructions": {
+    "translationPrompt": "Podaj po francusku",
+    "wordExplanationTemplate": "„{answer}” oznacza „{cue}”."
+  }
+}

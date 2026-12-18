@@ -1,0 +1,209 @@
+{
+  "version": 2,
+  "entries": [
+    {
+      "id": "cheveux",
+      "group": "Części ciała",
+      "source": "Unité 7, s. 41, zad. 1.",
+      "variants": {
+        "pl": {
+          "text": "włosy"
+        },
+        "fr": {
+          "text": "les cheveux"
+        }
+      },
+      "illustration": {
+        "symbol": "💇",
+        "caption": "les cheveux — włosy"
+      }
+    },
+    {
+      "id": "tete",
+      "group": "Części ciała",
+      "source": "Unité 7, s. 41, zad. 1.",
+      "variants": {
+        "pl": {
+          "text": "głowa"
+        },
+        "fr": {
+          "text": "la tête"
+        }
+      },
+      "illustration": {
+        "symbol": "🙂",
+        "caption": "la tête — głowa"
+      }
+    },
+    {
+      "id": "yeux",
+      "group": "Części ciała",
+      "source": "Unité 7, s. 41, zad. 1.",
+      "variants": {
+        "pl": {
+          "text": "oczy"
+        },
+        "fr": {
+          "text": "les yeux"
+        }
+      },
+      "illustration": {
+        "symbol": "👀",
+        "caption": "les yeux — oczy"
+      }
+    },
+    {
+      "id": "oreille",
+      "group": "Części ciała",
+      "source": "Unité 7, s. 41, zad. 1.",
+      "variants": {
+        "pl": {
+          "text": "ucho"
+        },
+        "fr": {
+          "text": "l’oreille"
+        }
+      },
+      "illustration": {
+        "symbol": "👂",
+        "caption": "l’oreille — ucho"
+      }
+    },
+    {
+      "id": "nez",
+      "group": "Części ciała",
+      "source": "Unité 7, s. 41, zad. 1.",
+      "variants": {
+        "pl": {
+          "text": "nos"
+        },
+        "fr": {
+          "text": "le nez"
+        }
+      },
+      "illustration": {
+        "symbol": "👃",
+        "caption": "le nez — nos"
+      }
+    },
+    {
+      "id": "bouche",
+      "group": "Części ciała",
+      "source": "Unité 7, s. 41, zad. 1.",
+      "variants": {
+        "pl": {
+          "text": "usta"
+        },
+        "fr": {
+          "text": "la bouche"
+        }
+      },
+      "illustration": {
+        "symbol": "👄",
+        "caption": "la bouche — usta"
+      }
+    },
+    {
+      "id": "cou",
+      "group": "Części ciała",
+      "source": "Unité 7, s. 41, zad. 1.",
+      "variants": {
+        "pl": {
+          "text": "szyja"
+        },
+        "fr": {
+          "text": "le cou"
+        }
+      },
+      "illustration": {
+        "symbol": "🧍",
+        "caption": "le cou — szyja"
+      }
+    },
+    {
+      "id": "bras",
+      "group": "Części ciała",
+      "source": "Unité 7, s. 41, zad. 1.",
+      "variants": {
+        "pl": {
+          "text": "ramię"
+        },
+        "fr": {
+          "text": "le bras"
+        }
+      },
+      "illustration": {
+        "symbol": "💪",
+        "caption": "le bras — ramię"
+      }
+    },
+    {
+      "id": "main",
+      "group": "Części ciała",
+      "source": "Unité 7, s. 41, zad. 1.",
+      "variants": {
+        "pl": {
+          "text": "dłoń"
+        },
+        "fr": {
+          "text": "la main"
+        }
+      },
+      "illustration": {
+        "symbol": "✋",
+        "caption": "la main — dłoń"
+      }
+    },
+    {
+      "id": "ventre",
+      "group": "Części ciała",
+      "source": "Unité 7, s. 41, zad. 1.",
+      "variants": {
+        "pl": {
+          "text": "brzuch"
+        },
+        "fr": {
+          "text": "le ventre"
+        }
+      },
+      "illustration": {
+        "symbol": "🧍",
+        "caption": "le ventre — brzuch"
+      }
+    },
+    {
+      "id": "jambe",
+      "group": "Części ciała",
+      "source": "Unité 7, s. 41, zad. 1.",
+      "variants": {
+        "pl": {
+          "text": "noga"
+        },
+        "fr": {
+          "text": "la jambe"
+        }
+      },
+      "illustration": {
+        "symbol": "🦵",
+        "caption": "la jambe — noga"
+      }
+    },
+    {
+      "id": "pied",
+      "group": "Części ciała",
+      "source": "Unité 7, s. 41, zad. 1.",
+      "variants": {
+        "pl": {
+          "text": "stopa"
+        },
+        "fr": {
+          "text": "le pied"
+        }
+      },
+      "illustration": {
+        "symbol": "🦶",
+        "caption": "le pied — stopa"
+      }
+    }
+  ]
+}

@@ -58,7 +58,7 @@ Przykładowy opis kursu (w `kurs.json` pole `moduleIds` zastępuje `modules`), b
 }
 ```
 
-Nie dodano tego przykładowego kursu do aplikacji. Produkcyjna treść zawiera wyłącznie kurs `angielski-hani` (Food i Technology). Tytułu, autorów, wydania i poziomu całego podręcznika nie ustalono, dlatego mają jawne `null`. Po potwierdzeniu autorów zapisujemy jako tablicę nazwisk, a poziomy np. jako `["A1", "A2"]`. Poziom A2 w metadanych Food nie jest automatycznie poziomem całej książki.
+Powyższy przykład ilustruje format; faktyczny kurs `francuski-hani` ma jeden moduł (Unité 7, powtórka części ciała do kartkówki, bez mapy — [karta](kursy/francuski-hani.md)). Poza nim produkcyjna treść zawiera kurs `angielski-hani` (Food i Technology). Tytułu, autorów, wydania i poziomu całego podręcznika nie ustalono, dlatego mają jawne `null`. Po potwierdzeniu autorów zapisujemy jako tablicę nazwisk, a poziomy np. jako `["A1", "A2"]`. Poziom A2 w metadanych Food nie jest automatycznie poziomem całej książki.
 
 Kody języków są niezależne od polskiego napisu wyświetlanego na kafelku: `en`, `fr`, `it`, `pl`, również poprawne kody regionalne, np. `fr-CA`. Polecenie i wzór objaśnienia są danymi kursu; nowy język nie wymaga dopisywania rozgałęzienia w silniku sesji. Wzór objaśnienia zawiera `{answer}` i `{cue}`. Nie wykonuje kodu ani HTML. Własne wyjaśnienie konkretnego pytania ma pierwszeństwo.
 

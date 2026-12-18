@@ -1,0 +1,48 @@
+{
+  "id": "francuski-unite-7",
+  "version": 1,
+  "order": 7,
+  "name": "Unité 7",
+  "subtitle": "Części ciała — powtórka do kartkówki",
+  "language": "Francuski",
+  "source": "Podręcznik, Unité 7, s. 41, zad. 1. Tytuł i wydanie podręcznika nie są ustalone.",
+  "label": "Z TWOICH MATERIAŁÓW",
+  "cover": "Unité 7",
+  "topics": [
+    "Części ciała"
+  ],
+  "basicFlashcardIds": [
+    "cheveux",
+    "tete",
+    "yeux",
+    "oreille",
+    "nez",
+    "bouche",
+    "cou",
+    "bras",
+    "main",
+    "ventre",
+    "jambe",
+    "pied"
+  ],
+  "wordTopics": [
+    {
+      "id": "czesci-ciala",
+      "title": "Części ciała",
+      "wordIds": [
+        "cheveux",
+        "tete",
+        "yeux",
+        "oreille",
+        "nez",
+        "bouche",
+        "cou",
+        "bras",
+        "main",
+        "ventre",
+        "jambe",
+        "pied"
+      ]
+    }
+  ]
+}

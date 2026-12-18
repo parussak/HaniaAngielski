@@ -1,4 +1,7 @@
 {
   "version": 1,
-  "courseFolders": ["angielski-hani"]
+  "courseFolders": [
+    "angielski-hani",
+    "francuski-hani"
+  ]
 }

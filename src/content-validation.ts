@@ -1,6 +1,6 @@
 import { normalizeAnswer } from './answers.ts';
 import type { Exercise,Module,Word } from './learning/model.ts';
-import { compareModules, sameCourse, translationPrompt } from './learning/scope.ts';
+import { compareModules, courseKey, sameCourse, translationPrompt } from './learning/scope.ts';
 import type { Course } from './materials/model.ts';
 import { compileVocabulary } from './materials/vocabulary.ts';
 import { languageCode } from './materials/validation.ts';
@@ -100,5 +100,8 @@ export function validateModules(input: unknown): Module[] {
     const dependency = modules.find(x=>x.id===required);
     if (!dependency || !sameCourse(dependency,m) || compareModules(dependency,m)>0) fail(`niedostępny, obcy lub późniejszy moduł w ${q.id}.`);
   }
-  return structuredClone(modules).sort(compareModules);
+  // Kursy nie są porównywalne między sobą: grupujemy je w kolejności pierwszego wystąpienia, a w kursie sortujemy.
+  const courseRank=new Map<string,number>();
+  for(const m of modules){const key=courseKey(m);if(!courseRank.has(key))courseRank.set(key,courseRank.size);}
+  return structuredClone(modules).sort((a,b)=>courseRank.get(courseKey(a))!-courseRank.get(courseKey(b))!||compareModules(a,b));
 }

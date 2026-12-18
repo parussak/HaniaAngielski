@@ -54,3 +54,13 @@ test('walidator chroni edycję treści: duplikaty, brak klucza, dwa poprawne wyb
     (m:any)=>delete m.words[0].source
   ]) {const copy=structuredClone(modules); edit(copy[0]); assert.throws(()=>validateModules(copy));}
 });
+
+test('walidacja nie przeplata kursów: moduły jednego kursu zostają obok siebie, po kolei',()=>{
+  const courseIds=[...new Set(library.modules.map(m=>m.courseId))];
+  assert.ok(courseIds.length>=2,'test wymaga co najmniej dwóch kursów w bibliotece');
+  const reversed=[...library.modules].reverse();
+  const result=validateModules(reversed);
+  // Kurs wystawiony pierwszy w wejściu jest pierwszy w wyniku; w kursie rządzi kolejność nauki.
+  const expected=[...new Set(reversed.map(m=>m.courseId))].flatMap(id=>library.modules.filter(m=>m.courseId===id));
+  assert.deepEqual(result.map(m=>m.id),expected.map(m=>m.id));
+});

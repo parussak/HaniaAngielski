@@ -1,0 +1,122 @@
+[
+  {
+    "id": "v-cheveux",
+    "wordId": "cheveux",
+    "distractorIds": [
+      "oreille",
+      "cou",
+      "ventre"
+    ],
+    "source": "Unité 7, s. 41, zad. 1."
+  },
+  {
+    "id": "v-tete",
+    "wordId": "tete",
+    "distractorIds": [
+      "nez",
+      "bras",
+      "jambe"
+    ],
+    "source": "Unité 7, s. 41, zad. 1."
+  },
+  {
+    "id": "v-yeux",
+    "wordId": "yeux",
+    "distractorIds": [
+      "bouche",
+      "main",
+      "pied"
+    ],
+    "source": "Unité 7, s. 41, zad. 1."
+  },
+  {
+    "id": "v-oreille",
+    "wordId": "oreille",
+    "distractorIds": [
+      "cou",
+      "ventre",
+      "cheveux"
+    ],
+    "source": "Unité 7, s. 41, zad. 1."
+  },
+  {
+    "id": "v-nez",
+    "wordId": "nez",
+    "distractorIds": [
+      "bras",
+      "jambe",
+      "tete"
+    ],
+    "source": "Unité 7, s. 41, zad. 1."
+  },
+  {
+    "id": "v-bouche",
+    "wordId": "bouche",
+    "distractorIds": [
+      "main",
+      "pied",
+      "yeux"
+    ],
+    "source": "Unité 7, s. 41, zad. 1."
+  },
+  {
+    "id": "v-cou",
+    "wordId": "cou",
+    "distractorIds": [
+      "ventre",
+      "cheveux",
+      "oreille"
+    ],
+    "source": "Unité 7, s. 41, zad. 1."
+  },
+  {
+    "id": "v-bras",
+    "wordId": "bras",
+    "distractorIds": [
+      "jambe",
+      "tete",
+      "nez"
+    ],
+    "source": "Unité 7, s. 41, zad. 1."
+  },
+  {
+    "id": "v-main",
+    "wordId": "main",
+    "distractorIds": [
+      "pied",
+      "yeux",
+      "bouche"
+    ],
+    "source": "Unité 7, s. 41, zad. 1."
+  },
+  {
+    "id": "v-ventre",
+    "wordId": "ventre",
+    "distractorIds": [
+      "cheveux",
+      "oreille",
+      "cou"
+    ],
+    "source": "Unité 7, s. 41, zad. 1."
+  },
+  {
+    "id": "v-jambe",
+    "wordId": "jambe",
+    "distractorIds": [
+      "tete",
+      "nez",
+      "bras"
+    ],
+    "source": "Unité 7, s. 41, zad. 1."
+  },
+  {
+    "id": "v-pied",
+    "wordId": "pied",
+    "distractorIds": [
+      "yeux",
+      "bouche",
+      "main"
+    ],
+    "source": "Unité 7, s. 41, zad. 1."
+  }
+]
