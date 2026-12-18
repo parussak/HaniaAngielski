@@ -14,7 +14,7 @@
         }
       },
       "illustration": {
-        "symbol": "💇",
+        "src": "illustrations/fr-body-cheveux.png",
         "caption": "les cheveux — włosy"
       }
     },
@@ -31,7 +31,7 @@
         }
       },
       "illustration": {
-        "symbol": "🙂",
+        "src": "illustrations/fr-body-tete.png",
         "caption": "la tête — głowa"
       }
     },
@@ -48,7 +48,7 @@
         }
       },
       "illustration": {
-        "symbol": "👀",
+        "src": "illustrations/fr-body-yeux.png",
         "caption": "les yeux — oczy"
       }
     },
@@ -65,7 +65,7 @@
         }
       },
       "illustration": {
-        "symbol": "👂",
+        "src": "illustrations/fr-body-oreille.png",
         "caption": "l’oreille — ucho"
       }
     },
@@ -82,7 +82,7 @@
         }
       },
       "illustration": {
-        "symbol": "👃",
+        "src": "illustrations/fr-body-nez.png",
         "caption": "le nez — nos"
       }
     },
@@ -99,7 +99,7 @@
         }
       },
       "illustration": {
-        "symbol": "👄",
+        "src": "illustrations/fr-body-bouche.png",
         "caption": "la bouche — usta"
       }
     },
@@ -116,7 +116,7 @@
         }
       },
       "illustration": {
-        "symbol": "🧍",
+        "src": "illustrations/fr-body-cou.png",
         "caption": "le cou — szyja"
       }
     },
@@ -133,7 +133,7 @@
         }
       },
       "illustration": {
-        "symbol": "💪",
+        "src": "illustrations/fr-body-bras.png",
         "caption": "le bras — ramię"
       }
     },
@@ -150,7 +150,7 @@
         }
       },
       "illustration": {
-        "symbol": "✋",
+        "src": "illustrations/fr-body-main.png",
         "caption": "la main — dłoń"
       }
     },
@@ -167,7 +167,7 @@
         }
       },
       "illustration": {
-        "symbol": "🧍",
+        "src": "illustrations/fr-body-ventre.png",
         "caption": "le ventre — brzuch"
       }
     },
@@ -184,7 +184,7 @@
         }
       },
       "illustration": {
-        "symbol": "🦵",
+        "src": "illustrations/fr-body-jambe.png",
         "caption": "la jambe — noga"
       }
     },
@@ -201,7 +201,7 @@
         }
       },
       "illustration": {
-        "symbol": "🦶",
+        "src": "illustrations/fr-body-pied.png",
         "caption": "le pied — stopa"
       }
     }
