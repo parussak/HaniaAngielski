@@ -30,7 +30,7 @@
       "waterfall",
       "forest"
     ],
-    "explanation": "Water to woda, a falls znaczy spada. Razem podpowiadają słowo waterfall.",
+    "explanation": "Water to woda, a fall znaczy spadać. Razem pasuje waterfall – wodospad.",
     "requires": [
       "unit-4-big-world"
     ],
@@ -469,7 +469,7 @@
   {
     "id": "world-14-1",
     "kind": "grammar",
-    "prompt": "Wybierz właściwą formę (fast).\n\nThe tiger is the ___ animal of all.",
+    "prompt": "Wybierz właściwą formę (fast).\n\nThe cheetah is the ___ animal of all.",
     "answers": [
       "fastest"
     ],
@@ -478,7 +478,7 @@
       "fastest",
       "fast"
     ],
-    "explanation": "Of all znaczy „ze wszystkich”, więc tygrys wygrywa w całej grupie. Do fast dodaj -est – fastest.",
+    "explanation": "Of all znaczy „ze wszystkich”, więc gepard wygrywa w całej grupie. Do fast dodaj -est – fastest.",
     "requires": [
       "unit-4-big-world"
     ],
@@ -638,7 +638,7 @@
       "bigger",
       "biggest"
     ],
-    "explanation": "In the zoo wskazuje na wszystkie węże w zoo, a the wyróżnia największego. W big po krótkim i podwój g i dodaj -est – biggest.",
+    "explanation": "In the zoo wskazuje na wszystkie węże w zoo, a the wyróżnia największego. W big po krótkiej samogłosce i stoi jedna spółgłoska g, więc podwój g i dodaj -est – biggest.",
     "requires": [
       "unit-4-big-world"
     ],
@@ -1083,7 +1083,7 @@
     ],
     "options": [
       "kayak",
-      "ticket office",
+      "climbing wall",
       "pyramid"
     ],
     "explanation": "Do pływania kajakiem potrzebujesz kajaka. Kayak to też nazwa łódki — kajak.",
